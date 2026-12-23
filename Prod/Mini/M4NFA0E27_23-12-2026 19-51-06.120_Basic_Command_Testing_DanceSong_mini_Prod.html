@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>QA Validation Report - M4NFA0E27</title>
+<style>:root{--ink:#172033;--muted:#667085;--line:#e5e7eb;--pass:#16833b;--pass-bg:#eaf7ee;--fail:#c73b3b;--fail-bg:#fdecec;--na:#667085;--na-bg:#f1f3f5;--blue:#315efb;}*{box-sizing:border-box}body{margin:0;font-family:Inter,Segoe UI,Arial,sans-serif;background:#f5f7fb;color:var(--ink)}.shell{max-width:1500px;margin:auto;padding:24px}.topbar{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-bottom:18px}.topbar h1{font-size:24px;margin:0}.topbar p{margin:5px 0 0;color:var(--muted)}.actions{display:flex;gap:8px}.btn{border:1px solid var(--line);background:#fff;border-radius:8px;padding:9px 12px;color:var(--ink);cursor:pointer}.health{border-radius:16px;padding:20px;margin-bottom:16px;background:#fff;border:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;gap:16px}.health.attention{border-left:5px solid var(--fail)}.health.healthy{border-left:5px solid var(--pass)}.health.neutral{border-left:5px solid var(--na)}.health-name{font-size:14px;color:var(--muted);font-weight:700;text-transform:uppercase}.health-status{font-size:22px;font-weight:800;margin-top:4px}.pass-rate{text-align:right}.pass-rate strong{font-size:28px}.progress{width:220px;height:8px;border-radius:99px;background:#edf0f4;overflow:hidden;margin-top:8px}.progress span{display:block;height:100%;background:var(--pass)}.cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-bottom:16px}.card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px}.card-label{color:var(--muted);font-size:13px}.card-value{font-size:28px;font-weight:800;margin-top:4px}.card.pass .card-value{color:var(--pass)}.card.fail .card-value{color:var(--fail)}.metadata{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin-bottom:16px;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px}.meta-label{display:block;color:var(--muted);font-size:11px;text-transform:uppercase;font-weight:700}.meta-value{display:block;margin-top:4px;font-size:13px;word-break:break-word}.toolbar{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px;display:flex;gap:8px;align-items:center;margin-bottom:16px}.toolbar input{flex:1;min-width:180px;border:1px solid var(--line);border-radius:8px;padding:9px 11px}.filter{border:0;background:#f1f3f6;border-radius:8px;padding:9px 12px;cursor:pointer}.filter.active{background:var(--ink);color:#fff}.failure-panel{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px;margin-bottom:16px}.failure-panel h2{font-size:16px;margin:0 0 10px}.reason-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.reason{background:#fff8f8;border-left:3px solid var(--fail);padding:10px;border-radius:6px;font-size:13px}.reason strong{float:right}details.section{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:12px;overflow:hidden}details.section summary{list-style:none;cursor:pointer;padding:14px 16px;font-weight:800;display:flex;justify-content:space-between}details.section summary::-webkit-details-marker{display:none}.section-count{color:var(--muted);font-weight:600}.table-wrap{overflow-x:auto;padding:0 12px 12px}table{border-collapse:collapse;width:100%;min-width:900px}th,td{border-bottom:1px solid var(--line);padding:10px 8px;text-align:left;vertical-align:top;font-size:13px}th{background:#fafbfc;color:#475467;font-size:12px;text-transform:uppercase}td.wrap{white-space:pre-wrap;word-break:break-word}.badge{display:inline-block;border-radius:99px;padding:4px 9px;font-size:12px;font-weight:800}.badge.pass{background:var(--pass-bg);color:var(--pass)}.badge.fail{background:var(--fail-bg);color:var(--fail)}.badge.na{background:var(--na-bg);color:var(--na)}tr.hidden{display:none}.empty{display:none;text-align:center;padding:24px;color:var(--muted)}@media(max-width:900px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}.metadata{grid-template-columns:repeat(2,minmax(0,1fr))}.reason-grid{grid-template-columns:1fr}.topbar{align-items:flex-start}.health{align-items:flex-start}.progress{width:140px}}@media(max-width:560px){.shell{padding:12px}.topbar{flex-direction:column}.cards{grid-template-columns:1fr}.metadata{grid-template-columns:1fr}.toolbar{flex-wrap:wrap}.toolbar input{flex-basis:100%}.health{flex-direction:column}.pass-rate{text-align:left}.actions{width:100%}.actions .btn{flex:1}}@media print{body{background:#fff}.shell{padding:0}.actions,.toolbar{display:none}.cards,.metadata,.health,.failure-panel,details.section{break-inside:avoid}}</style></head><body><main class="shell">
+<header class="topbar"><div><h1>QA Validation Report</h1><p>Execution results and test-case details</p></div><div class="actions"><button class="btn" type="button" onclick="window.print()">Print / Save PDF</button><button class="btn" type="button" id="exportCsv">Export CSV</button></div></header>
+<section class="health attention"><div><span class="health-name">Overall test health</span><div class="health-status">Attention Required</div></div><div class="pass-rate"><strong>58%</strong><div>Execution pass rate</div><div class="progress"><span style="width:58%"></span></div></div></section>
+<section class="cards"><article class="card"><span class="card-label">Total executed</span><div class="card-value">19</div></article><article class="card pass"><span class="card-label">Passed</span><div class="card-value">11</div></article><article class="card fail"><span class="card-label">Failed</span><div class="card-value">3</div></article><article class="card"><span class="card-label">N/A / No result</span><div class="card-value">5</div></article></section>
+<section class="metadata"><div><span class="meta-label">Environment</span><span class="meta-value">prod</span></div><div><span class="meta-label">Bot</span><span class="meta-value">M4NFA0E27</span></div><div><span class="meta-label">Skill ID</span><span class="meta-value">30</span></div><div><span class="meta-label">Login</span><span class="meta-value">Yes (3)</span></div><div><span class="meta-label">Framework</span><span class="meta-value">Java / Maven</span></div><div><span class="meta-label">Generated</span><span class="meta-value">2026-12-23 19:51:06.329</span></div></section>
+<section class="toolbar"><input id="reportSearch" type="search" placeholder="Search questions, answers, intent, or failure reason" aria-label="Search report"><button class="filter active" type="button" data-filter="ALL">All</button><button class="filter" type="button" data-filter="PASS">Passed</button><button class="filter" type="button" data-filter="FAIL">Failed</button><button class="filter" type="button" data-filter="N/A">N/A</button></section>
+<section class="failure-panel"><h2>Failure Analysis</h2><div class="reason-grid"><div class="reason">None of the expected phrases found: Pan cake song<strong>1</strong></div><div class="reason">None of the expected phrases found: Hallowen song<strong>1</strong></div><div class="reason">None of the expected phrases found: Boomber dance song<strong>1</strong></div></div></section>
+<details class="section" open><summary><span>Basic command - mini</span><span class="section-count">19 tests | 11 passed | 3 failed | 5 N/A</span></summary><div class="table-wrap"><table><thead><tr><th>Question</th><th>Expected Word</th><th>Actual Output</th><th>Intent</th><th>Result</th><th>Failure Reason</th></tr></thead><tbody>
+<tr data-status="FAIL" data-search="can you dance on pan cake song pan cake song ans--&gt;sure!
+ans--&gt;looks like its dance o'clock!
+ans--&gt;let's roll into the rhythm with baby shark dance song!  none of the expected phrases found: pan cake song"><td class="wrap">Can you dance on Pan cake song</td><td class="wrap">Pan cake song</td><td class="wrap">Ans--&gt;Sure!
+Ans--&gt;Looks like its dance o'clock!
+Ans--&gt;Let's roll into the rhythm with Baby Shark Dance song!</td><td></td><td><span class="badge fail">FAIL</span></td><td class="wrap">None of the expected phrases found: Pan cake song</td></tr>
+<tr data-status="PASS" data-search="can you dance on happy holidays dance song happy holidays dance song ans--&gt;you got it!
+ans--&gt;you tap your toes and i'll roll my wheels to happy holidays dance song.
+ans--&gt;oooh! that felt good!
+ans--&gt;should we dance to the same song again? miko.danceskills.specific "><td class="wrap">Can you dance on Happy Holidays Dance song</td><td class="wrap">Happy Holidays Dance song</td><td class="wrap">Ans--&gt;You got it!
+Ans--&gt;You tap your toes and I'll roll my wheels to Happy Holidays Dance song.
+Ans--&gt;Oooh! That felt good!
+Ans--&gt;Should we dance to the same song again?</td><td>MIKO.DANCESKILLS.SPECIFIC</td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="PASS" data-search="can you dance on banana dance song banana dance song ans--&gt;sure!
+ans--&gt;you tap your toes and i'll roll my wheels to banana dance song.
+ans--&gt;oooh! that felt good!
+ans--&gt;should we dance to the same song again? miko.danceskills.specific "><td class="wrap">Can you dance on banana Dance song</td><td class="wrap">banana Dance song</td><td class="wrap">Ans--&gt;Sure!
+Ans--&gt;You tap your toes and I'll roll my wheels to banana Dance song.
+Ans--&gt;Oooh! That felt good!
+Ans--&gt;Should we dance to the same song again?</td><td>MIKO.DANCESKILLS.SPECIFIC</td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="PASS" data-search="can you dance on monkey dance song monkey dance song ans--&gt;you got it!
+ans--&gt;let's roll into the rhythm with monkey dance song!
+ans--&gt;i'm having a blast!
+ans--&gt;should we keep going to the same song? miko.danceskills.specific "><td class="wrap">Can you dance on Monkey Dance song</td><td class="wrap">Monkey Dance song</td><td class="wrap">Ans--&gt;You got it!
+Ans--&gt;Let's roll into the rhythm with Monkey Dance song!
+Ans--&gt;I'm having a blast!
+Ans--&gt;Should we keep going to the same song?</td><td>MIKO.DANCESKILLS.SPECIFIC</td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="PASS" data-search="can you dance on dada dance song dada dance song ans--&gt;sure!
+ans--&gt;you tap your toes and i'll roll my wheels to dada dance song.
+ans--&gt;oooh! that felt good!
+ans--&gt;should we dance to the same song again? miko.danceskills.specific "><td class="wrap">Can you dance on DaDa Dance song</td><td class="wrap">DaDa Dance song</td><td class="wrap">Ans--&gt;Sure!
+Ans--&gt;You tap your toes and I'll roll my wheels to DaDa Dance song.
+Ans--&gt;Oooh! That felt good!
+Ans--&gt;Should we dance to the same song again?</td><td>MIKO.DANCESKILLS.SPECIFIC</td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="PASS" data-search="can you dance on tutting song tutting dance song ans--&gt;you got it!
+ans--&gt;let's roll into the rhythm with tutting dance song!
+ans--&gt;i'm having a blast!
+ans--&gt;should we keep going to the same song? miko.danceskills.specific "><td class="wrap">Can you dance on Tutting song</td><td class="wrap">Tutting dance song</td><td class="wrap">Ans--&gt;You got it!
+Ans--&gt;Let's roll into the rhythm with Tutting dance song!
+Ans--&gt;I'm having a blast!
+Ans--&gt;Should we keep going to the same song?</td><td>MIKO.DANCESKILLS.SPECIFIC</td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="FAIL" data-search="can you dance on hallowen song hallowen song ans--&gt;you got it!
+ans--&gt;looks like its dance o'clock!
+ans--&gt;let's roll into the rhythm with pancake dance song!  none of the expected phrases found: hallowen song"><td class="wrap">Can you dance on Hallowen song</td><td class="wrap">Hallowen song</td><td class="wrap">Ans--&gt;You got it!
+Ans--&gt;Looks like its dance o'clock!
+Ans--&gt;Let's roll into the rhythm with Pancake dance song!</td><td></td><td><span class="badge fail">FAIL</span></td><td class="wrap">None of the expected phrases found: Hallowen song</td></tr>
+<tr data-status="FAIL" data-search="can you dance on boomber dance song boomber dance song ans--&gt;you got it!
+ans--&gt;looks like its dance o'clock!
+ans--&gt;let's roll into the rhythm with pancake dance song!  none of the expected phrases found: boomber dance song"><td class="wrap">Can you dance on Boomber dance song</td><td class="wrap">Boomber dance song</td><td class="wrap">Ans--&gt;You got it!
+Ans--&gt;Looks like its dance o'clock!
+Ans--&gt;Let's roll into the rhythm with Pancake dance song!</td><td></td><td><span class="badge fail">FAIL</span></td><td class="wrap">None of the expected phrases found: Boomber dance song</td></tr>
+<tr data-status="PASS" data-search="can you dance on skippy dance song skippy dance song ans--&gt;you got it!
+ans--&gt;let's roll into the rhythm with skippy dance song!
+ans--&gt;oooh! that felt good!
+ans--&gt;should we dance to the same song again? miko.danceskills.specific "><td class="wrap">Can you dance on Skippy dance song</td><td class="wrap">Skippy dance song</td><td class="wrap">Ans--&gt;You got it!
+Ans--&gt;Let's roll into the rhythm with Skippy Dance song!
+Ans--&gt;Oooh! That felt good!
+Ans--&gt;Should we dance to the same song again?</td><td>MIKO.DANCESKILLS.SPECIFIC</td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="PASS" data-search="can you dance on punk dance song punk dance song ans--&gt;you got it!
+ans--&gt;put me on a flat spot with nothing in the way.
+ans--&gt;let's roll into the rhythm with punk dance song!
+ans--&gt;oooh! that felt good!
+ans--&gt;should we dance to the same song again? miko.danceskills.specific "><td class="wrap">Can you dance on Punk dance song</td><td class="wrap">Punk dance song</td><td class="wrap">Ans--&gt;You got it!
+Ans--&gt;Put me on a flat spot with nothing in the way.
+Ans--&gt;Let's roll into the rhythm with Punk dance song!
+Ans--&gt;Oooh! That felt good!
+Ans--&gt;Should we dance to the same song again?</td><td>MIKO.DANCESKILLS.SPECIFIC</td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="PASS" data-search="can you dance on baby shark dance song baby shark dance song ans--&gt;sure!
+ans--&gt;put me on a flat spot with nothing in the way.
+ans--&gt;let's roll into the rhythm with baby shark dance song!
+ans--&gt;i'm having a blast!
+ans--&gt;should we keep going to the same song? miko.danceskills.specific "><td class="wrap">Can you dance on Baby Shark Dance song</td><td class="wrap">Baby Shark Dance song</td><td class="wrap">Ans--&gt;Sure!
+Ans--&gt;Put me on a flat spot with nothing in the way.
+Ans--&gt;Let's roll into the rhythm with Baby Shark Dance song!
+Ans--&gt;I'm having a blast!
+Ans--&gt;Should we keep going to the same song?</td><td>MIKO.DANCESKILLS.SPECIFIC</td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="PASS" data-search="can you dance on put your hands up dance song put your hands up dance song ans--&gt;you got it!
+ans--&gt;put me on a flat spot with nothing in the way.
+ans--&gt;let's roll into the rhythm with put your hands up dance song!
+ans--&gt;oooh! that felt good!
+ans--&gt;should we dance to the same song again? miko.danceskills.specific "><td class="wrap">Can you dance on Put your Hands up Dance song</td><td class="wrap">Put your Hands up Dance song</td><td class="wrap">Ans--&gt;You got it!
+Ans--&gt;Put me on a flat spot with nothing in the way.
+Ans--&gt;Let's roll into the rhythm with Put your Hands up Dance song!
+Ans--&gt;Oooh! That felt good!
+Ans--&gt;Should we dance to the same song again?</td><td>MIKO.DANCESKILLS.SPECIFIC</td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="PASS" data-search="can you dance on apple and banana dance song apple and banana dance song ans--&gt;you got it!
+ans--&gt;put me on a flat spot with nothing in the way.
+ans--&gt;let's roll into the rhythm with apple and banana dance song!
+ans--&gt;i'm having a blast!
+ans--&gt;should we keep going to the same song? miko.danceskills.specific "><td class="wrap">Can you dance on Apple and banana Dance song</td><td class="wrap">Apple and banana Dance song</td><td class="wrap">Ans--&gt;You got it!
+Ans--&gt;Put me on a flat spot with nothing in the way.
+Ans--&gt;Let's roll into the rhythm with Apple and Banana Dance song!
+Ans--&gt;I'm having a blast!
+Ans--&gt;Should we keep going to the same song?</td><td>MIKO.DANCESKILLS.SPECIFIC</td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="PASS" data-search="can you dance on animal dance song animal dance song ans--&gt;you got it!
+ans--&gt;put me on a flat spot with nothing in the way.
+ans--&gt;you tap your toes and i'll roll my wheels to animal dance song.
+ans--&gt;i'm having a blast!
+ans--&gt;should we keep going to the same song? miko.danceskills.specific "><td class="wrap">Can you dance on Animal Dance song</td><td class="wrap">Animal Dance song</td><td class="wrap">Ans--&gt;You got it!
+Ans--&gt;Put me on a flat spot with nothing in the way.
+Ans--&gt;You tap your toes and I'll roll my wheels to Animal Dance song.
+Ans--&gt;I'm having a blast!
+Ans--&gt;Should we keep going to the same song?</td><td>MIKO.DANCESKILLS.SPECIFIC</td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="N/A" data-search="lets dance null ans--&gt;you got it!
+ans--&gt;looks like its dance o'clock!
+ans--&gt;you tap your toes and i'll roll my wheels to pancake dance song.  "><td class="wrap">Lets dance</td><td class="wrap"></td><td class="wrap">Ans--&gt;You got it!
+Ans--&gt;Looks like its dance o'clock!
+Ans--&gt;You tap your toes and I'll roll my wheels to Pancake dance song.</td><td></td><td><span class="badge na">N/A</span></td><td class="wrap"></td></tr>
+<tr data-status="N/A" data-search="open dance master null ans--&gt;you got it!
+ans--&gt;looks like its dance o'clock!
+ans--&gt;you tap your toes and i'll roll my wheels to pancake dance song.  "><td class="wrap">Open dance master</td><td class="wrap"></td><td class="wrap">Ans--&gt;You got it!
+Ans--&gt;Looks like its dance o'clock!
+Ans--&gt;You tap your toes and I'll roll my wheels to Pancake dance song.</td><td></td><td><span class="badge na">N/A</span></td><td class="wrap"></td></tr>
+<tr data-status="N/A" data-search="can we dance  null ans--&gt;you got it!
+ans--&gt;looks like its dance o'clock!
+ans--&gt;you tap your toes and i'll roll my wheels to pancake dance song.  "><td class="wrap">Can we dance </td><td class="wrap"></td><td class="wrap">Ans--&gt;You got it!
+Ans--&gt;Looks like its dance o'clock!
+Ans--&gt;You tap your toes and I'll roll my wheels to Pancake dance song.</td><td></td><td><span class="badge na">N/A</span></td><td class="wrap"></td></tr>
+<tr data-status="N/A" data-search="can you dance for me null ans--&gt;sure!
+ans--&gt;looks like its dance o'clock!
+ans--&gt;let's roll into the rhythm with pancake dance song!  "><td class="wrap">Can you dance for me</td><td class="wrap"></td><td class="wrap">Ans--&gt;Sure!
+Ans--&gt;Looks like its dance o'clock!
+Ans--&gt;Let's roll into the rhythm with Pancake dance song!</td><td></td><td><span class="badge na">N/A</span></td><td class="wrap"></td></tr>
+<tr data-status="N/A" data-search="dance for me null ans--&gt;sure!
+ans--&gt;looks like its dance o'clock!
+ans--&gt;let's roll into the rhythm with monkey dance song!  "><td class="wrap">dance for me</td><td class="wrap"></td><td class="wrap">Ans--&gt;Sure!
+Ans--&gt;Looks like its dance o'clock!
+Ans--&gt;Let's roll into the rhythm with Monkey Dance song!</td><td></td><td><span class="badge na">N/A</span></td><td class="wrap"></td></tr>
+</tbody></table><div class="empty">No test cases match the current filters.</div></div></details>
+<script>const search=document.getElementById('reportSearch');let activeFilter='ALL';function applyFilters(){const q=(search.value||'').toLowerCase();document.querySelectorAll('tr[data-status]').forEach(row=>{const statusMatch=activeFilter==='ALL'||row.dataset.status===activeFilter;const searchMatch=!q||row.dataset.search.includes(q);row.classList.toggle('hidden',!(statusMatch&&searchMatch));});document.querySelectorAll('details.section').forEach(section=>{const visible=[...section.querySelectorAll('tr[data-status]')].some(row=>!row.classList.contains('hidden'));section.querySelector('.empty').style.display=visible?'none':'block';});}search.addEventListener('input',applyFilters);document.querySelectorAll('.filter').forEach(button=>button.addEventListener('click',()=>{document.querySelectorAll('.filter').forEach(b=>b.classList.remove('active'));button.classList.add('active');activeFilter=button.dataset.filter;applyFilters();}));document.getElementById('exportCsv').addEventListener('click',()=>{const sections=[...document.querySelectorAll('details.section')];let csv='Sheet,Question,Expected Word,Actual Output,Intent,Result,Failure Reason\n';sections.forEach(section=>{const sheet=(section.querySelector('summary span')?.textContent||'').replace(/"/g,'""');section.querySelectorAll('tr[data-status]').forEach(row=>{if(row.classList.contains('hidden'))return;const cells=[...row.cells].map(cell=>{let text=(cell.innerText||'').trim();if(text.includes(',')||text.includes('"')||text.includes('\n'))text='"'+text.replace(/"/g,'""')+'"';return text;});csv+=['"'+sheet+'"',...cells].join(',')+'\n';});});const blob=new Blob([csv],{type:'text/csv;charset=utf-8'});const url=URL.createObjectURL(blob);const a=document.createElement('a');a.href=url;a.download='qa-validation-report.csv';a.click();URL.revokeObjectURL(url);});</script></main></body></html>

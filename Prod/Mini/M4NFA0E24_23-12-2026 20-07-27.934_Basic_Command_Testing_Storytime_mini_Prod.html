@@ -1,0 +1,1064 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>QA Validation Report - M4NFA0E24</title>
+<style>:root{--ink:#172033;--muted:#667085;--line:#e5e7eb;--pass:#16833b;--pass-bg:#eaf7ee;--fail:#c73b3b;--fail-bg:#fdecec;--na:#667085;--na-bg:#f1f3f5;--blue:#315efb;}*{box-sizing:border-box}body{margin:0;font-family:Inter,Segoe UI,Arial,sans-serif;background:#f5f7fb;color:var(--ink)}.shell{max-width:1500px;margin:auto;padding:24px}.topbar{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-bottom:18px}.topbar h1{font-size:24px;margin:0}.topbar p{margin:5px 0 0;color:var(--muted)}.actions{display:flex;gap:8px}.btn{border:1px solid var(--line);background:#fff;border-radius:8px;padding:9px 12px;color:var(--ink);cursor:pointer}.health{border-radius:16px;padding:20px;margin-bottom:16px;background:#fff;border:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;gap:16px}.health.attention{border-left:5px solid var(--fail)}.health.healthy{border-left:5px solid var(--pass)}.health.neutral{border-left:5px solid var(--na)}.health-name{font-size:14px;color:var(--muted);font-weight:700;text-transform:uppercase}.health-status{font-size:22px;font-weight:800;margin-top:4px}.pass-rate{text-align:right}.pass-rate strong{font-size:28px}.progress{width:220px;height:8px;border-radius:99px;background:#edf0f4;overflow:hidden;margin-top:8px}.progress span{display:block;height:100%;background:var(--pass)}.cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-bottom:16px}.card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px}.card-label{color:var(--muted);font-size:13px}.card-value{font-size:28px;font-weight:800;margin-top:4px}.card.pass .card-value{color:var(--pass)}.card.fail .card-value{color:var(--fail)}.metadata{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin-bottom:16px;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px}.meta-label{display:block;color:var(--muted);font-size:11px;text-transform:uppercase;font-weight:700}.meta-value{display:block;margin-top:4px;font-size:13px;word-break:break-word}.toolbar{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px;display:flex;gap:8px;align-items:center;margin-bottom:16px}.toolbar input{flex:1;min-width:180px;border:1px solid var(--line);border-radius:8px;padding:9px 11px}.filter{border:0;background:#f1f3f6;border-radius:8px;padding:9px 12px;cursor:pointer}.filter.active{background:var(--ink);color:#fff}.failure-panel{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px;margin-bottom:16px}.failure-panel h2{font-size:16px;margin:0 0 10px}.reason-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.reason{background:#fff8f8;border-left:3px solid var(--fail);padding:10px;border-radius:6px;font-size:13px}.reason strong{float:right}details.section{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:12px;overflow:hidden}details.section summary{list-style:none;cursor:pointer;padding:14px 16px;font-weight:800;display:flex;justify-content:space-between}details.section summary::-webkit-details-marker{display:none}.section-count{color:var(--muted);font-weight:600}.table-wrap{overflow-x:auto;padding:0 12px 12px}table{border-collapse:collapse;width:100%;min-width:900px}th,td{border-bottom:1px solid var(--line);padding:10px 8px;text-align:left;vertical-align:top;font-size:13px}th{background:#fafbfc;color:#475467;font-size:12px;text-transform:uppercase}td.wrap{white-space:pre-wrap;word-break:break-word}.badge{display:inline-block;border-radius:99px;padding:4px 9px;font-size:12px;font-weight:800}.badge.pass{background:var(--pass-bg);color:var(--pass)}.badge.fail{background:var(--fail-bg);color:var(--fail)}.badge.na{background:var(--na-bg);color:var(--na)}tr.hidden{display:none}.empty{display:none;text-align:center;padding:24px;color:var(--muted)}@media(max-width:900px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}.metadata{grid-template-columns:repeat(2,minmax(0,1fr))}.reason-grid{grid-template-columns:1fr}.topbar{align-items:flex-start}.health{align-items:flex-start}.progress{width:140px}}@media(max-width:560px){.shell{padding:12px}.topbar{flex-direction:column}.cards{grid-template-columns:1fr}.metadata{grid-template-columns:1fr}.toolbar{flex-wrap:wrap}.toolbar input{flex-basis:100%}.health{flex-direction:column}.pass-rate{text-align:left}.actions{width:100%}.actions .btn{flex:1}}@media print{body{background:#fff}.shell{padding:0}.actions,.toolbar{display:none}.cards,.metadata,.health,.failure-panel,details.section{break-inside:avoid}}</style></head><body><main class="shell">
+<header class="topbar"><div><h1>QA Validation Report</h1><p>Execution results and test-case details</p></div><div class="actions"><button class="btn" type="button" onclick="window.print()">Print / Save PDF</button><button class="btn" type="button" id="exportCsv">Export CSV</button></div></header>
+<section class="health attention"><div><span class="health-name">Overall test health</span><div class="health-status">Attention Required</div></div><div class="pass-rate"><strong>99%</strong><div>Execution pass rate</div><div class="progress"><span style="width:99%"></span></div></div></section>
+<section class="cards"><article class="card"><span class="card-label">Total executed</span><div class="card-value">148</div></article><article class="card pass"><span class="card-label">Passed</span><div class="card-value">146</div></article><article class="card fail"><span class="card-label">Failed</span><div class="card-value">2</div></article><article class="card"><span class="card-label">N/A / No result</span><div class="card-value">0</div></article></section>
+<section class="metadata"><div><span class="meta-label">Environment</span><span class="meta-value">prod</span></div><div><span class="meta-label">Bot</span><span class="meta-value">M4NFA0E24</span></div><div><span class="meta-label">Skill ID</span><span class="meta-value">30</span></div><div><span class="meta-label">Login</span><span class="meta-value">Yes (3)</span></div><div><span class="meta-label">Framework</span><span class="meta-value">Java / Maven</span></div><div><span class="meta-label">Generated</span><span class="meta-value">2026-12-23 20:07:28.287</span></div></section>
+<section class="toolbar"><input id="reportSearch" type="search" placeholder="Search questions, answers, intent, or failure reason" aria-label="Search report"><button class="filter active" type="button" data-filter="ALL">All</button><button class="filter" type="button" data-filter="PASS">Passed</button><button class="filter" type="button" data-filter="FAIL">Failed</button><button class="filter" type="button" data-filter="N/A">N/A</button></section>
+<section class="failure-panel"><h2>Failure Analysis</h2><div class="reason-grid"><div class="reason">None of the expected phrases found: Simms Taback’s Dinosaurs<strong>1</strong></div><div class="reason">None of the expected phrases found: Simms Taback’s Safari Animals<strong>1</strong></div></div></section>
+<details class="section" open><summary><span>Basic command - mini</span><span class="section-count">148 tests | 146 passed | 2 failed | 0 N/A</span></summary><div class="table-wrap"><table><thead><tr><th>Question</th><th>Expected Word</th><th>Actual Output</th><th>Intent</th><th>Result</th><th>Failure Reason</th></tr></thead><tbody>
+<tr data-status="PASS" data-search="can you tell me a story  sure, got it ans--&gt;sure!
+ans--&gt;welcome to the fantastic world of stories,
+ans--&gt;it's story time!
+ans--&gt;let's hear coco from disney
+ans--&gt;that was great!
+ans--&gt;wanna listen to another one?  "><td class="wrap">Can you tell me a story </td><td class="wrap">Sure, got it</td><td class="wrap">Ans--&gt;Sure!
+Ans--&gt;Welcome to the fantastic world of stories,
+Ans--&gt;It's story time!
+Ans--&gt;Let's hear COCO from Disney
+Ans--&gt;That was great!
+Ans--&gt;Wanna listen to another one?</td><td></td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="PASS" data-search="cay you say a fantastic story sure, got it ans--&gt;sure!
+ans--&gt;welcome to the fantastic world of stories,
+ans--&gt;it's story time!
+ans--&gt;let's hear alice in wonderland from disney
+ans--&gt;that was great!
+ans--&gt;wanna listen to another one?  "><td class="wrap">Cay you say a fantastic story</td><td class="wrap">Sure, got it</td><td class="wrap">Ans--&gt;Sure!
+Ans--&gt;Welcome to the fantastic world of stories,
+Ans--&gt;It's story time!
+Ans--&gt;Let's hear Alice in Wonderland from Disney
+Ans--&gt;That was great!
+Ans--&gt;Wanna listen to another one?</td><td></td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="PASS" data-search="tell me a fantastic story sure, got it ans--&gt;you got it!
+ans--&gt;it's story time!
+ans--&gt;let's hear the lion king from disney
+ans--&gt;that was fun!
+ans--&gt;wanna listen to another one?  "><td class="wrap">Tell me a fantastic story</td><td class="wrap">Sure, got it</td><td class="wrap">Ans--&gt;You got it!
+Ans--&gt;It's story time!
+Ans--&gt;Let's hear The lion king from Disney
+Ans--&gt;That was fun!
+Ans--&gt;Wanna listen to another one?</td><td></td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="PASS" data-search="tell me a story sure, got it ans--&gt;you got it!
+ans--&gt;it's story time!
+ans--&gt;let's hear 101 dalmatians from disney
+ans--&gt;that was great!
+ans--&gt;wanna listen to another one?  "><td class="wrap">Tell me a story</td><td class="wrap">Sure, got it</td><td class="wrap">Ans--&gt;You got it!
+Ans--&gt;It's story time!
+Ans--&gt;Let's hear 101 Dalmatians from Disney
+Ans--&gt;That was great!
+Ans--&gt;Wanna listen to another one?</td><td></td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="PASS" data-search="can you play mickeys birthday story mickeys, birthday ans--&gt;sure!
+ans--&gt;let's hear mickeys birthday from disney
+ans--&gt;that was fun!
+ans--&gt;wanna listen to another one? miko.storytelling.story "><td class="wrap">Can you play Mickeys Birthday story</td><td class="wrap">Mickeys, Birthday</td><td class="wrap">Ans--&gt;Sure!
+Ans--&gt;Let's hear Mickeys Birthday from Disney
+Ans--&gt;That was fun!
+Ans--&gt;Wanna listen to another one?</td><td>MIKO.STORYTELLING.STORY</td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="PASS" data-search="can you play the incredibles story the, incredibles ans--&gt;sure!
+ans--&gt;let's hear the incredibles from disney
+ans--&gt;that was great!
+ans--&gt;wanna listen to another one? miko.storytelling.story "><td class="wrap">Can you play The Incredibles story</td><td class="wrap">The, Incredibles</td><td class="wrap">Ans--&gt;Sure!
+Ans--&gt;Let's hear The Incredibles from Disney
+Ans--&gt;That was great!
+Ans--&gt;Wanna listen to another one?</td><td>MIKO.STORYTELLING.STORY</td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="PASS" data-search="can you play dumbo the flying elephant story dumbo the flying elephant ans--&gt;you got it!
+ans--&gt;let's hear dumbo the flying elephant from disney
+ans--&gt;that was fun!
+ans--&gt;wanna listen to another one? miko.storytelling.story "><td class="wrap">Can you play Dumbo the flying elephant story</td><td class="wrap">Dumbo the flying elephant</td><td class="wrap">Ans--&gt;You got it!
+Ans--&gt;Let's hear Dumbo the flying elephant from Disney
+Ans--&gt;That was fun!
+Ans--&gt;Wanna listen to another one?</td><td>MIKO.STORYTELLING.STORY</td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="PASS" data-search="can you play alice in wonderland story alice in wonderland ans--&gt;you got it!
+ans--&gt;let's hear alice in wonderland from disney
+ans--&gt;that was great!
+ans--&gt;wanna listen to another one? miko.storytelling.story "><td class="wrap">Can you play Alice in Wonderland story</td><td class="wrap">Alice in Wonderland</td><td class="wrap">Ans--&gt;You got it!
+Ans--&gt;Let's hear Alice in Wonderland from Disney
+Ans--&gt;That was great!
+Ans--&gt;Wanna listen to another one?</td><td>MIKO.STORYTELLING.STORY</td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="PASS" data-search="can you play the jungle book story the jungle book ans--&gt;you got it!
+ans--&gt;let's hear the jungle book from disney
+ans--&gt;that was fun!
+ans--&gt;wanna listen to another one? miko.storytelling.story "><td class="wrap">Can you play The Jungle Book story</td><td class="wrap">The Jungle Book</td><td class="wrap">Ans--&gt;You got it!
+Ans--&gt;Let's hear The Jungle Book from Disney
+Ans--&gt;That was fun!
+Ans--&gt;Wanna listen to another one?</td><td>MIKO.STORYTELLING.STORY</td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="PASS" data-search="can you play bambi story bambi ans--&gt;sure!
+ans--&gt;let's hear bambi from disney
+ans--&gt;that was great!
+ans--&gt;wanna listen to another one? miko.storytelling.story "><td class="wrap">Can you play Bambi story</td><td class="wrap">Bambi</td><td class="wrap">Ans--&gt;Sure!
+Ans--&gt;Let's hear Bambi from Disney
+Ans--&gt;That was great!
+Ans--&gt;Wanna listen to another one?</td><td>MIKO.STORYTELLING.STORY</td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="PASS" data-search="can you play the lion king story the lion king ans--&gt;sure!
+ans--&gt;let's hear the lion king from disney
+ans--&gt;that was fun!
+ans--&gt;wanna listen to another one? miko.storytelling.story "><td class="wrap">Can you play The lion king story</td><td class="wrap">The lion king</td><td class="wrap">Ans--&gt;Sure!
+Ans--&gt;Let's hear The lion king from Disney
+Ans--&gt;That was fun!
+Ans--&gt;Wanna listen to another one?</td><td>MIKO.STORYTELLING.STORY</td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="PASS" data-search="can you play 101 dalmatians story 101 dalmatians ans--&gt;sure!
+ans--&gt;let's hear 101 dalmatians from disney
+ans--&gt;that was fun!
+ans--&gt;wanna listen to another one? miko.storytelling.story "><td class="wrap">Can you play 101 Dalmatians story</td><td class="wrap">101 Dalmatians</td><td class="wrap">Ans--&gt;Sure!
+Ans--&gt;Let's hear 101 Dalmatians from Disney
+Ans--&gt;That was fun!
+Ans--&gt;Wanna listen to another one?</td><td>MIKO.STORYTELLING.STORY</td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="PASS" data-search="can you play crystal cave story crystal cave ans--&gt;you got it!
+ans--&gt;let's hear crystal cave from story book
+ans--&gt;that was fun!
+ans--&gt;wanna listen to another one? miko.storytelling.story "><td class="wrap">Can you play Crystal Cave story</td><td class="wrap">Crystal Cave</td><td class="wrap">Ans--&gt;You got it!
+Ans--&gt;Let's hear Crystal Cave from Story Book
+Ans--&gt;That was fun!
+Ans--&gt;Wanna listen to another one?</td><td>MIKO.STORYTELLING.STORY</td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="PASS" data-search="can you play dino past story dino past ans--&gt;sure!
+ans--&gt;let's hear dino past from story book
+ans--&gt;that was fun!
+ans--&gt;wanna listen to another one? miko.storytelling.story "><td class="wrap">Can you play Dino Past story</td><td class="wrap">Dino Past</td><td class="wrap">Ans--&gt;Sure!
+Ans--&gt;Let's hear Dino Past from Story Book
+Ans--&gt;That was fun!
+Ans--&gt;Wanna listen to another one?</td><td>MIKO.STORYTELLING.STORY</td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="PASS" data-search="can you play summer is here! story summer is here! ans--&gt;sure!
+ans--&gt;let's hear summer is here! from story book
+ans--&gt;that was fun!
+ans--&gt;wanna listen to another one? miko.storytelling.story "><td class="wrap">Can you play Summer is Here! story</td><td class="wrap">Summer is Here!</td><td class="wrap">Ans--&gt;Sure!
+Ans--&gt;Let's hear Summer is Here! from Story Book
+Ans--&gt;That was fun!
+Ans--&gt;Wanna listen to another one?</td><td>MIKO.STORYTELLING.STORY</td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="PASS" data-search="can you play i love mardi gras story i love mardi gras ans--&gt;you got it!
+ans--&gt;let's hear i love mardi gras from story book
+ans--&gt;that was great!
+ans--&gt;wanna listen to another one? miko.storytelling.story "><td class="wrap">Can you play I Love Mardi Gras story</td><td class="wrap">I Love Mardi Gras</td><td class="wrap">Ans--&gt;You got it!
+Ans--&gt;Let's hear I Love Mardi Gras from Story Book
+Ans--&gt;That was great!
+Ans--&gt;Wanna listen to another one?</td><td>MIKO.STORYTELLING.STORY</td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="PASS" data-search="can you play my toothbrush story my toothbrush ans--&gt;you got it!
+ans--&gt;let's hear my toothbrush from story book
+ans--&gt;that was great!
+ans--&gt;wanna listen to another one? miko.storytelling.story "><td class="wrap">Can you play My Toothbrush story</td><td class="wrap">My Toothbrush</td><td class="wrap">Ans--&gt;You got it!
+Ans--&gt;Let's hear My Toothbrush from Story Book
+Ans--&gt;That was great!
+Ans--&gt;Wanna listen to another one?</td><td>MIKO.STORYTELLING.STORY</td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="PASS" data-search="can you play taste of the moon story taste of the moon ans--&gt;you got it!
+ans--&gt;let's hear taste of the moon from story book
+ans--&gt;that was great!
+ans--&gt;wanna listen to another one? miko.storytelling.story "><td class="wrap">Can you play Taste of the Moon story</td><td class="wrap">Taste of the Moon</td><td class="wrap">Ans--&gt;You got it!
+Ans--&gt;Let's hear Taste of the Moon from Story Book
+Ans--&gt;That was great!
+Ans--&gt;Wanna listen to another one?</td><td>MIKO.STORYTELLING.STORY</td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="PASS" data-search="can you play anna's bedtime story anna's bedtime ans--&gt;sure!
+ans--&gt;let's hear anna's bedtime from story book
+ans--&gt;that was fun!
+ans--&gt;wanna listen to another one? miko.storytelling.story "><td class="wrap">Can you play Anna's Bedtime story</td><td class="wrap">Anna's Bedtime</td><td class="wrap">Ans--&gt;Sure!
+Ans--&gt;Let's hear Anna's Bedtime from Story Book
+Ans--&gt;That was fun!
+Ans--&gt;Wanna listen to another one?</td><td>MIKO.STORYTELLING.STORY</td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="PASS" data-search="can you play emma's dreams story emma's dreams ans--&gt;you got it!
+ans--&gt;let's hear emma's dreams from story book
+ans--&gt;that was fun!
+ans--&gt;wanna listen to another one? miko.storytelling.story "><td class="wrap">Can you play Emma's Dreams story</td><td class="wrap">Emma's Dreams</td><td class="wrap">Ans--&gt;You got it!
+Ans--&gt;Let's hear Emma's Dreams from Story Book
+Ans--&gt;That was fun!
+Ans--&gt;Wanna listen to another one?</td><td>MIKO.STORYTELLING.STORY</td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="PASS" data-search="can you play underground quest story underground quest ans--&gt;sure!
+ans--&gt;let's hear underground quest from story book
+ans--&gt;that was fun!
+ans--&gt;wanna listen to another one? miko.storytelling.story "><td class="wrap">Can you play Underground Quest story</td><td class="wrap">Underground Quest</td><td class="wrap">Ans--&gt;Sure!
+Ans--&gt;Let's hear Underground Quest from Story Book
+Ans--&gt;That was fun!
+Ans--&gt;Wanna listen to another one?</td><td>MIKO.STORYTELLING.STORY</td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="PASS" data-search="can you play rex's might story rex's might ans--&gt;sure!
+ans--&gt;let's hear rex's might from story book
+ans--&gt;that was great!
+ans--&gt;wanna listen to another one? miko.storytelling.story "><td class="wrap">Can you play Rex's Might story</td><td class="wrap">Rex's Might</td><td class="wrap">Ans--&gt;Sure!
+Ans--&gt;Let's hear Rex's Might from Story Book
+Ans--&gt;That was great!
+Ans--&gt;Wanna listen to another one?</td><td>MIKO.STORYTELLING.STORY</td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="PASS" data-search="can you play dino differences story dino differences ans--&gt;sure!
+ans--&gt;let's hear dino differences from story book
+ans--&gt;that was fun!
+ans--&gt;wanna listen to another one? miko.storytelling.story "><td class="wrap">Can you play Dino Differences story</td><td class="wrap">Dino Differences</td><td class="wrap">Ans--&gt;Sure!
+Ans--&gt;Let's hear Dino Differences from Story Book
+Ans--&gt;That was fun!
+Ans--&gt;Wanna listen to another one?</td><td>MIKO.STORYTELLING.STORY</td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="PASS" data-search="can you play santa's journey story santa's journey ans--&gt;sure!
+ans--&gt;let's hear santa's journey from story book
+ans--&gt;that was fun!
+ans--&gt;wanna listen to another one? miko.storytelling.story "><td class="wrap">Can you play Santa's Journey story</td><td class="wrap">Santa's Journey</td><td class="wrap">Ans--&gt;Sure!
+Ans--&gt;Let's hear Santa's Journey from Story Book
+Ans--&gt;That was fun!
+Ans--&gt;Wanna listen to another one?</td><td>MIKO.STORYTELLING.STORY</td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="PASS" data-search="can you play rudolph's hello story rudolph's hello ans--&gt;you got it!
+ans--&gt;let's hear rudolph's hello from story book
+ans--&gt;that was great!
+ans--&gt;wanna listen to another one? miko.storytelling.story "><td class="wrap">Can you play Rudolph's Hello story</td><td class="wrap">Rudolph's Hello</td><td class="wrap">Ans--&gt;You got it!
+Ans--&gt;Let's hear Rudolph's Hello from Story Book
+Ans--&gt;That was great!
+Ans--&gt;Wanna listen to another one?</td><td>MIKO.STORYTELLING.STORY</td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="PASS" data-search="can you play lost christmas tree story lost christmas tree ans--&gt;you got it!
+ans--&gt;let's hear lost christmas tree from story book
+ans--&gt;that was fun!
+ans--&gt;wanna listen to another one? miko.storytelling.story "><td class="wrap">Can you play Lost Christmas Tree story</td><td class="wrap">Lost Christmas Tree</td><td class="wrap">Ans--&gt;You got it!
+Ans--&gt;Let's hear Lost Christmas Tree from Story Book
+Ans--&gt;That was fun!
+Ans--&gt;Wanna listen to another one?</td><td>MIKO.STORYTELLING.STORY</td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="PASS" data-search="can you play pajama eyes story pajama eyes ans--&gt;sure!
+ans--&gt;let's hear pajama eyes from story book
+ans--&gt;that was fun!
+ans--&gt;wanna listen to another one? miko.storytelling.story "><td class="wrap">Can you play Pajama Eyes story</td><td class="wrap">Pajama Eyes</td><td class="wrap">Ans--&gt;Sure!
+Ans--&gt;Let's hear Pajama Eyes from Story Book
+Ans--&gt;That was fun!
+Ans--&gt;Wanna listen to another one?</td><td>MIKO.STORYTELLING.STORY</td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="PASS" data-search="can you play magic box story magic box ans--&gt;you got it!
+ans--&gt;let's hear magic box from story book
+ans--&gt;that was great!
+ans--&gt;wanna listen to another one? miko.storytelling.story "><td class="wrap">Can you play Magic Box story</td><td class="wrap">Magic Box</td><td class="wrap">Ans--&gt;You got it!
+Ans--&gt;Let's hear Magic Box from Story Book
+Ans--&gt;That was great!
+Ans--&gt;Wanna listen to another one?</td><td>MIKO.STORYTELLING.STORY</td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="PASS" data-search="can you play the doubtful circle story the doubtful circle ans--&gt;sure!
+ans--&gt;let's hear the doubtful circle from story book
+ans--&gt;that was fun!
+ans--&gt;wanna listen to another one? miko.storytelling.story "><td class="wrap">Can you play The Doubtful Circle story</td><td class="wrap">The Doubtful Circle</td><td class="wrap">Ans--&gt;Sure!
+Ans--&gt;Let's hear The Doubtful Circle from Story Book
+Ans--&gt;That was fun!
+Ans--&gt;Wanna listen to another one?</td><td>MIKO.STORYTELLING.STORY</td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="PASS" data-search="can you play rex race story rex race ans--&gt;you got it!
+ans--&gt;let's hear rex race from story book
+ans--&gt;that was fun!
+ans--&gt;wanna listen to another one? miko.storytelling.story "><td class="wrap">Can you play Rex Race story</td><td class="wrap">Rex Race</td><td class="wrap">Ans--&gt;You got it!
+Ans--&gt;Let's hear Rex Race from Story Book
+Ans--&gt;That was fun!
+Ans--&gt;Wanna listen to another one?</td><td>MIKO.STORYTELLING.STORY</td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="PASS" data-search="can you play a musical adventure story a musical adventure ans--&gt;sure!
+ans--&gt;let's hear a musical adventure from story book
+ans--&gt;that was fun!
+ans--&gt;wanna listen to another one? miko.storytelling.story "><td class="wrap">Can you play A Musical Adventure story</td><td class="wrap">A Musical Adventure</td><td class="wrap">Ans--&gt;Sure!
+Ans--&gt;Let's hear A Musical Adventure from Story Book
+Ans--&gt;That was fun!
+Ans--&gt;Wanna listen to another one?</td><td>MIKO.STORYTELLING.STORY</td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="PASS" data-search="can you play body protection story body protection ans--&gt;you got it!
+ans--&gt;let's hear body protection from story book
+ans--&gt;that was great!
+ans--&gt;wanna listen to another one? miko.storytelling.story "><td class="wrap">Can you play Body Protection story</td><td class="wrap">Body Protection</td><td class="wrap">Ans--&gt;You got it!
+Ans--&gt;Let's hear Body Protection from Story Book
+Ans--&gt;That was great!
+Ans--&gt;Wanna listen to another one?</td><td>MIKO.STORYTELLING.STORY</td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="PASS" data-search="can you play mole the rat story mole the rat ans--&gt;sure!
+ans--&gt;let's hear mole the rat from story book
+ans--&gt;that was fun!
+ans--&gt;wanna listen to another one? miko.storytelling.story "><td class="wrap">Can you play Mole the Rat story</td><td class="wrap">Mole the Rat</td><td class="wrap">Ans--&gt;Sure!
+Ans--&gt;Let's hear Mole the Rat from Story Book
+Ans--&gt;That was fun!
+Ans--&gt;Wanna listen to another one?</td><td>MIKO.STORYTELLING.STORY</td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="PASS" data-search="can you play a world of eggs story a world of eggs ans--&gt;you got it!
+ans--&gt;let's hear a world of eggs from story book
+ans--&gt;that was great!
+ans--&gt;wanna listen to another one? miko.storytelling.story "><td class="wrap">Can you play A World of Eggs story</td><td class="wrap">A World of Eggs</td><td class="wrap">Ans--&gt;You got it!
+Ans--&gt;Let's hear A World of Eggs from Story Book
+Ans--&gt;That was great!
+Ans--&gt;Wanna listen to another one?</td><td>MIKO.STORYTELLING.STORY</td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="PASS" data-search="can you play a story for the brave story a story for the brave ans--&gt;sure!
+ans--&gt;let's hear a story for the brave from story book
+ans--&gt;that was fun!
+ans--&gt;wanna listen to another one? miko.storytelling.story "><td class="wrap">Can you play A Story for the Brave story</td><td class="wrap">A Story for the Brave</td><td class="wrap">Ans--&gt;Sure!
+Ans--&gt;Let's hear A Story for the Brave from Story Book
+Ans--&gt;That was fun!
+Ans--&gt;Wanna listen to another one?</td><td>MIKO.STORYTELLING.STORY</td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="PASS" data-search="can you play the ocean's waves story the ocean's waves ans--&gt;sure!
+ans--&gt;let's hear the ocean's waves from story book
+ans--&gt;that was fun!
+ans--&gt;wanna listen to another one? miko.storytelling.story "><td class="wrap">Can you play The Ocean's Waves story</td><td class="wrap">The Ocean's Waves</td><td class="wrap">Ans--&gt;Sure!
+Ans--&gt;Let's hear The Ocean's Waves from Story Book
+Ans--&gt;That was fun!
+Ans--&gt;Wanna listen to another one?</td><td>MIKO.STORYTELLING.STORY</td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="PASS" data-search="can you play lost mommy story lost mommy ans--&gt;you got it!
+ans--&gt;let's hear lost mommy from story book
+ans--&gt;that was great!
+ans--&gt;wanna listen to another one? miko.storytelling.story "><td class="wrap">Can you play Lost Mommy story</td><td class="wrap">Lost Mommy</td><td class="wrap">Ans--&gt;You got it!
+Ans--&gt;Let's hear Lost Mommy from Story Book
+Ans--&gt;That was great!
+Ans--&gt;Wanna listen to another one?</td><td>MIKO.STORYTELLING.STORY</td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="PASS" data-search="can you play zebra colors story zebra colors ans--&gt;you got it!
+ans--&gt;let's hear zebra colors from story book
+ans--&gt;that was fun!
+ans--&gt;wanna listen to another one? miko.storytelling.story "><td class="wrap">Can you play Zebra Colors story</td><td class="wrap">Zebra Colors</td><td class="wrap">Ans--&gt;You got it!
+Ans--&gt;Let's hear Zebra Colors from Story Book
+Ans--&gt;That was fun!
+Ans--&gt;Wanna listen to another one?</td><td>MIKO.STORYTELLING.STORY</td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="PASS" data-search="can you play the jungle story story the jungle story ans--&gt;sure!
+ans--&gt;let's hear the jungle story from story book
+ans--&gt;that was great!
+ans--&gt;wanna listen to another one? miko.storytelling.story "><td class="wrap">Can you play The Jungle Story story</td><td class="wrap">The Jungle Story</td><td class="wrap">Ans--&gt;Sure!
+Ans--&gt;Let's hear The Jungle Story from Story Book
+Ans--&gt;That was great!
+Ans--&gt;Wanna listen to another one?</td><td>MIKO.STORYTELLING.STORY</td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="PASS" data-search="can you play zola finds a rainbow story zola finds a rainbow ans--&gt;you got it!
+ans--&gt;let's hear zola finds a rainbow from kidloland stories
+ans--&gt;that was great!
+ans--&gt;wanna listen to another one? miko.storytelling.story "><td class="wrap">Can you play Zola finds a Rainbow story</td><td class="wrap">Zola finds a Rainbow</td><td class="wrap">Ans--&gt;You got it!
+Ans--&gt;Let's hear Zola finds a Rainbow from Kidloland Stories
+Ans--&gt;That was great!
+Ans--&gt;Wanna listen to another one?</td><td>MIKO.STORYTELLING.STORY</td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="PASS" data-search="can you play zola's trip into space story zola's trip into space ans--&gt;sure!
+ans--&gt;let's hear zola's trip into space from kidloland stories
+ans--&gt;that was great!
+ans--&gt;wanna listen to another one? miko.storytelling.story "><td class="wrap">Can you play Zola's Trip into Space story</td><td class="wrap">Zola's Trip into Space</td><td class="wrap">Ans--&gt;Sure!
+Ans--&gt;Let's hear Zola's Trip into Space from Kidloland Stories
+Ans--&gt;That was great!
+Ans--&gt;Wanna listen to another one?</td><td>MIKO.STORYTELLING.STORY</td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="PASS" data-search="can you play lion and mouse story lion and mouse ans--&gt;you got it!
+ans--&gt;let's hear lion and mouse from kidloland stories
+ans--&gt;that was fun!
+ans--&gt;wanna listen to another one? miko.storytelling.story "><td class="wrap">Can you play Lion and Mouse story</td><td class="wrap">Lion and Mouse</td><td class="wrap">Ans--&gt;You got it!
+Ans--&gt;Let's hear Lion and Mouse from Kidloland Stories
+Ans--&gt;That was fun!
+Ans--&gt;Wanna listen to another one?</td><td>MIKO.STORYTELLING.STORY</td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="PASS" data-search="can you play thirsty crow story thirsty crow ans--&gt;sure!
+ans--&gt;let's hear thirsty crow from kidloland stories
+ans--&gt;that was great!
+ans--&gt;wanna listen to another one? miko.storytelling.story "><td class="wrap">Can you play Thirsty Crow story</td><td class="wrap">Thirsty Crow</td><td class="wrap">Ans--&gt;Sure!
+Ans--&gt;Let's hear Thirsty Crow from Kidloland Stories
+Ans--&gt;That was great!
+Ans--&gt;Wanna listen to another one?</td><td>MIKO.STORYTELLING.STORY</td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="PASS" data-search="can you play boy who cried wolf story boy who cried wolf ans--&gt;sure!
+ans--&gt;let's hear boy who cried wolf from kidloland stories
+ans--&gt;that was great!
+ans--&gt;wanna listen to another one? miko.storytelling.story "><td class="wrap">Can you play Boy Who Cried Wolf story</td><td class="wrap">Boy Who Cried Wolf</td><td class="wrap">Ans--&gt;Sure!
+Ans--&gt;Let's hear Boy Who Cried Wolf from Kidloland Stories
+Ans--&gt;That was great!
+Ans--&gt;Wanna listen to another one?</td><td>MIKO.STORYTELLING.STORY</td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="PASS" data-search="can you play lion, bear and fox story lion, bear and fox ans--&gt;sure!
+ans--&gt;let's hear lion, bear and fox from kidloland stories
+ans--&gt;that was fun!
+ans--&gt;wanna listen to another one? miko.storytelling.story "><td class="wrap">Can you play Lion, Bear and Fox story</td><td class="wrap">Lion, Bear and Fox</td><td class="wrap">Ans--&gt;Sure!
+Ans--&gt;Let's hear Lion, Bear and Fox from Kidloland Stories
+Ans--&gt;That was fun!
+Ans--&gt;Wanna listen to another one?</td><td>MIKO.STORYTELLING.STORY</td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="PASS" data-search="can you play ant and grasshopper story ant and grasshopper ans--&gt;you got it!
+ans--&gt;let's hear ant and grasshopper from kidloland stories
+ans--&gt;that was great!
+ans--&gt;wanna listen to another one? miko.storytelling.story "><td class="wrap">Can you play Ant and Grasshopper story</td><td class="wrap">Ant and Grasshopper</td><td class="wrap">Ans--&gt;You got it!
+Ans--&gt;Let's hear Ant and Grasshopper from Kidloland Stories
+Ans--&gt;That was great!
+Ans--&gt;Wanna listen to another one?</td><td>MIKO.STORYTELLING.STORY</td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="PASS" data-search="can you play dog and bone story dog and bone ans--&gt;you got it!
+ans--&gt;let's hear dog and bone from kidloland stories
+ans--&gt;that was great!
+ans--&gt;wanna listen to another one? miko.storytelling.story "><td class="wrap">Can you play Dog and Bone story</td><td class="wrap">Dog and Bone</td><td class="wrap">Ans--&gt;You got it!
+Ans--&gt;Let's hear Dog and Bone from Kidloland Stories
+Ans--&gt;That was great!
+Ans--&gt;Wanna listen to another one?</td><td>MIKO.STORYTELLING.STORY</td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="PASS" data-search="can you play fox and crow story fox and crow ans--&gt;you got it!
+ans--&gt;let's hear fox and crow from kidloland stories
+ans--&gt;that was great!
+ans--&gt;wanna listen to another one? miko.storytelling.story "><td class="wrap">Can you play Fox and Crow story</td><td class="wrap">Fox and Crow</td><td class="wrap">Ans--&gt;You got it!
+Ans--&gt;Let's hear Fox and Crow from Kidloland Stories
+Ans--&gt;That was great!
+Ans--&gt;Wanna listen to another one?</td><td>MIKO.STORYTELLING.STORY</td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="PASS" data-search="can you play fox and grapes story fox and grapes ans--&gt;you got it!
+ans--&gt;let's hear fox and grapes from kidloland stories
+ans--&gt;that was fun!
+ans--&gt;wanna listen to another one? miko.storytelling.story "><td class="wrap">Can you play Fox and Grapes story</td><td class="wrap">Fox and Grapes</td><td class="wrap">Ans--&gt;You got it!
+Ans--&gt;Let's hear Fox and Grapes from Kidloland Stories
+Ans--&gt;That was fun!
+Ans--&gt;Wanna listen to another one?</td><td>MIKO.STORYTELLING.STORY</td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="PASS" data-search="can you play fox and stork story fox and stork ans--&gt;sure!
+ans--&gt;let's hear fox and stork from kidloland stories
+ans--&gt;that was fun!
+ans--&gt;wanna listen to another one? miko.storytelling.story "><td class="wrap">Can you play Fox and Stork story</td><td class="wrap">Fox and Stork</td><td class="wrap">Ans--&gt;Sure!
+Ans--&gt;Let's hear Fox and Stork from Kidloland Stories
+Ans--&gt;That was fun!
+Ans--&gt;Wanna listen to another one?</td><td>MIKO.STORYTELLING.STORY</td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="PASS" data-search="can you play bear and bees story bear and bees ans--&gt;sure!
+ans--&gt;let's hear bear and bees from kidloland stories
+ans--&gt;that was fun!
+ans--&gt;wanna listen to another one? miko.storytelling.story "><td class="wrap">Can you play Bear and Bees story</td><td class="wrap">Bear and Bees</td><td class="wrap">Ans--&gt;Sure!
+Ans--&gt;Let's hear Bear and Bees from Kidloland Stories
+Ans--&gt;That was fun!
+Ans--&gt;Wanna listen to another one?</td><td>MIKO.STORYTELLING.STORY</td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="PASS" data-search="can you play cat and fox story cat and fox ans--&gt;you got it!
+ans--&gt;let's hear cat and fox from kidloland stories
+ans--&gt;that was fun!
+ans--&gt;wanna listen to another one? miko.storytelling.story "><td class="wrap">Can you play Cat and Fox story</td><td class="wrap">Cat and Fox</td><td class="wrap">Ans--&gt;You got it!
+Ans--&gt;Let's hear Cat and Fox from Kidloland Stories
+Ans--&gt;That was fun!
+Ans--&gt;Wanna listen to another one?</td><td>MIKO.STORYTELLING.STORY</td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="PASS" data-search="can you play honest woodcutter story honest woodcutter ans--&gt;you got it!
+ans--&gt;let's hear honest woodcutter from kidloland stories
+ans--&gt;that was great!
+ans--&gt;wanna listen to another one? miko.storytelling.story "><td class="wrap">Can you play Honest Woodcutter story</td><td class="wrap">Honest Woodcutter</td><td class="wrap">Ans--&gt;You got it!
+Ans--&gt;Let's hear Honest Woodcutter from Kidloland Stories
+Ans--&gt;That was great!
+Ans--&gt;Wanna listen to another one?</td><td>MIKO.STORYTELLING.STORY</td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="PASS" data-search="can you play town and country mouse story town and country mouse ans--&gt;sure!
+ans--&gt;let's hear town and country mouse from kidloland stories
+ans--&gt;that was great!
+ans--&gt;wanna listen to another one? miko.storytelling.story "><td class="wrap">Can you play Town and Country Mouse story</td><td class="wrap">Town and Country Mouse</td><td class="wrap">Ans--&gt;Sure!
+Ans--&gt;Let's hear Town and Country Mouse from Kidloland Stories
+Ans--&gt;That was great!
+Ans--&gt;Wanna listen to another one?</td><td>MIKO.STORYTELLING.STORY</td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="PASS" data-search="can you play two stubborn goats story two stubborn goats ans--&gt;you got it!
+ans--&gt;let's hear two stubborn goats from kidloland stories
+ans--&gt;that was fun!
+ans--&gt;wanna listen to another one? miko.storytelling.story "><td class="wrap">Can you play Two Stubborn Goats story</td><td class="wrap">Two Stubborn Goats</td><td class="wrap">Ans--&gt;You got it!
+Ans--&gt;Let's hear Two Stubborn Goats from Kidloland Stories
+Ans--&gt;That was fun!
+Ans--&gt;Wanna listen to another one?</td><td>MIKO.STORYTELLING.STORY</td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="PASS" data-search="can you play fox and goat story fox and goat ans--&gt;sure!
+ans--&gt;let's hear fox and goat from kidloland stories
+ans--&gt;that was fun!
+ans--&gt;wanna listen to another one? miko.storytelling.story "><td class="wrap">Can you play Fox and Goat story</td><td class="wrap">Fox and Goat</td><td class="wrap">Ans--&gt;Sure!
+Ans--&gt;Let's hear Fox and Goat from Kidloland Stories
+Ans--&gt;That was fun!
+Ans--&gt;Wanna listen to another one?</td><td>MIKO.STORYTELLING.STORY</td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="PASS" data-search="can you play wolf and house dog story wolf and house dog ans--&gt;sure!
+ans--&gt;let's hear wolf and house dog from kidloland stories
+ans--&gt;that was fun!
+ans--&gt;wanna listen to another one? miko.storytelling.story "><td class="wrap">Can you play Wolf and House Dog story</td><td class="wrap">Wolf and House Dog</td><td class="wrap">Ans--&gt;Sure!
+Ans--&gt;Let's hear Wolf and House Dog from Kidloland Stories
+Ans--&gt;That was fun!
+Ans--&gt;Wanna listen to another one?</td><td>MIKO.STORYTELLING.STORY</td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="PASS" data-search="can you play three little pigs story three little pigs ans--&gt;you got it!
+ans--&gt;let's hear three little pigs from kidloland stories
+ans--&gt;that was fun!
+ans--&gt;wanna listen to another one? miko.storytelling.story "><td class="wrap">Can you play Three Little Pigs story</td><td class="wrap">Three Little Pigs</td><td class="wrap">Ans--&gt;You got it!
+Ans--&gt;Let's hear Three Little Pigs from Kidloland Stories
+Ans--&gt;That was fun!
+Ans--&gt;Wanna listen to another one?</td><td>MIKO.STORYTELLING.STORY</td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="PASS" data-search="can you play cindy and magical tree story cindy and magical tree ans--&gt;you got it!
+ans--&gt;let's hear cindy and magical tree from kidloland stories
+ans--&gt;that was great!
+ans--&gt;wanna listen to another one? miko.storytelling.story "><td class="wrap">Can you play Cindy and Magical Tree story</td><td class="wrap">Cindy and Magical Tree</td><td class="wrap">Ans--&gt;You got it!
+Ans--&gt;Let's hear Cindy and Magical Tree from Kidloland Stories
+Ans--&gt;That was great!
+Ans--&gt;Wanna listen to another one?</td><td>MIKO.STORYTELLING.STORY</td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="PASS" data-search="can you play sun and wind story sun and wind ans--&gt;sure!
+ans--&gt;let's hear sun and wind from kidloland stories
+ans--&gt;that was great!
+ans--&gt;wanna listen to another one? miko.storytelling.story "><td class="wrap">Can you play Sun and Wind story</td><td class="wrap">Sun and Wind</td><td class="wrap">Ans--&gt;Sure!
+Ans--&gt;Let's hear Sun and Wind from Kidloland Stories
+Ans--&gt;That was great!
+Ans--&gt;Wanna listen to another one?</td><td>MIKO.STORYTELLING.STORY</td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="PASS" data-search="can you play bear and travelers story bear and travelers ans--&gt;sure!
+ans--&gt;let's hear bear and travelers from kidloland stories
+ans--&gt;that was fun!
+ans--&gt;wanna listen to another one? miko.storytelling.story "><td class="wrap">Can you play Bear and Travelers story</td><td class="wrap">Bear and Travelers</td><td class="wrap">Ans--&gt;Sure!
+Ans--&gt;Let's hear Bear and Travelers from Kidloland Stories
+Ans--&gt;That was fun!
+Ans--&gt;Wanna listen to another one?</td><td>MIKO.STORYTELLING.STORY</td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="PASS" data-search="can you play midas and golden touch story midas and golden touch ans--&gt;sure!
+ans--&gt;let's hear midas and golden touch from kidloland stories
+ans--&gt;that was great!
+ans--&gt;wanna listen to another one? miko.storytelling.story "><td class="wrap">Can you play Midas and Golden Touch story</td><td class="wrap">Midas and Golden Touch</td><td class="wrap">Ans--&gt;Sure!
+Ans--&gt;Let's hear Midas and Golden Touch from Kidloland Stories
+Ans--&gt;That was great!
+Ans--&gt;Wanna listen to another one?</td><td>MIKO.STORYTELLING.STORY</td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="PASS" data-search="can you play frog prince story frog prince ans--&gt;sure!
+ans--&gt;let's hear frog prince from kidloland stories
+ans--&gt;that was great!
+ans--&gt;wanna listen to another one? miko.storytelling.story "><td class="wrap">Can you play Frog Prince story</td><td class="wrap">Frog Prince</td><td class="wrap">Ans--&gt;Sure!
+Ans--&gt;Let's hear Frog Prince from Kidloland Stories
+Ans--&gt;That was great!
+Ans--&gt;Wanna listen to another one?</td><td>MIKO.STORYTELLING.STORY</td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="PASS" data-search="can you play giant turnip story giant turnip ans--&gt;you got it!
+ans--&gt;let's hear giant turnip from kidloland stories
+ans--&gt;that was fun!
+ans--&gt;wanna listen to another one? miko.storytelling.story "><td class="wrap">Can you play Giant Turnip story</td><td class="wrap">Giant Turnip</td><td class="wrap">Ans--&gt;You got it!
+Ans--&gt;Let's hear Giant Turnip from Kidloland Stories
+Ans--&gt;That was fun!
+Ans--&gt;Wanna listen to another one?</td><td>MIKO.STORYTELLING.STORY</td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="PASS" data-search="can you play a princess for a day story a princess for a day ans--&gt;sure!
+ans--&gt;let's hear a princess for a day from kidloland stories
+ans--&gt;that was great!
+ans--&gt;wanna listen to another one? miko.storytelling.story "><td class="wrap">Can you play A Princess for a Day story</td><td class="wrap">A Princess for a Day</td><td class="wrap">Ans--&gt;Sure!
+Ans--&gt;Let's hear A Princess for a Day from Kidloland Stories
+Ans--&gt;That was great!
+Ans--&gt;Wanna listen to another one?</td><td>MIKO.STORYTELLING.STORY</td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="PASS" data-search="can you play bundle of sticks story bundle of sticks ans--&gt;you got it!
+ans--&gt;let's hear bundle of sticks from kidloland stories
+ans--&gt;that was fun!
+ans--&gt;wanna listen to another one? miko.storytelling.story "><td class="wrap">Can you play Bundle of Sticks story</td><td class="wrap">Bundle of Sticks</td><td class="wrap">Ans--&gt;You got it!
+Ans--&gt;Let's hear Bundle of Sticks from Kidloland Stories
+Ans--&gt;That was fun!
+Ans--&gt;Wanna listen to another one?</td><td>MIKO.STORYTELLING.STORY</td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="PASS" data-search="can you play town and country mouse story town and country mouse ans--&gt;sure!
+ans--&gt;let's hear town and country mouse from kidloland stories
+ans--&gt;that was great!
+ans--&gt;wanna listen to another one? miko.storytelling.story "><td class="wrap">Can you play Town and Country Mouse story</td><td class="wrap">Town and Country Mouse</td><td class="wrap">Ans--&gt;Sure!
+Ans--&gt;Let's hear Town and Country Mouse from Kidloland Stories
+Ans--&gt;That was great!
+Ans--&gt;Wanna listen to another one?</td><td>MIKO.STORYTELLING.STORY</td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="PASS" data-search="can you play two stubborn goats story two stubborn goats ans--&gt;sure!
+ans--&gt;let's hear two stubborn goats from kidloland stories
+ans--&gt;that was fun!
+ans--&gt;wanna listen to another one? miko.storytelling.story "><td class="wrap">Can you play Two Stubborn Goats story</td><td class="wrap">Two Stubborn Goats</td><td class="wrap">Ans--&gt;Sure!
+Ans--&gt;Let's hear Two Stubborn Goats from Kidloland Stories
+Ans--&gt;That was fun!
+Ans--&gt;Wanna listen to another one?</td><td>MIKO.STORYTELLING.STORY</td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="PASS" data-search="can you play fox and goat story fox and goat ans--&gt;sure!
+ans--&gt;let's hear fox and goat from kidloland stories
+ans--&gt;that was great!
+ans--&gt;wanna listen to another one? miko.storytelling.story "><td class="wrap">Can you play Fox and Goat story</td><td class="wrap">Fox and Goat</td><td class="wrap">Ans--&gt;Sure!
+Ans--&gt;Let's hear Fox and Goat from Kidloland Stories
+Ans--&gt;That was great!
+Ans--&gt;Wanna listen to another one?</td><td>MIKO.STORYTELLING.STORY</td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="PASS" data-search="can you play wolf and house dog story wolf and house dog ans--&gt;sure!
+ans--&gt;let's hear wolf and house dog from kidloland stories
+ans--&gt;that was great!
+ans--&gt;wanna listen to another one? miko.storytelling.story "><td class="wrap">Can you play Wolf and House Dog story</td><td class="wrap">Wolf and House Dog</td><td class="wrap">Ans--&gt;Sure!
+Ans--&gt;Let's hear Wolf and House Dog from Kidloland Stories
+Ans--&gt;That was great!
+Ans--&gt;Wanna listen to another one?</td><td>MIKO.STORYTELLING.STORY</td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="PASS" data-search="can you play three little pigs story three little pigs ans--&gt;sure!
+ans--&gt;let's hear three little pigs from kidloland stories
+ans--&gt;that was fun!
+ans--&gt;wanna listen to another one? miko.storytelling.story "><td class="wrap">Can you play Three Little Pigs story</td><td class="wrap">Three Little Pigs</td><td class="wrap">Ans--&gt;Sure!
+Ans--&gt;Let's hear Three Little Pigs from Kidloland Stories
+Ans--&gt;That was fun!
+Ans--&gt;Wanna listen to another one?</td><td>MIKO.STORYTELLING.STORY</td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="PASS" data-search="can you play cindy and magical tree story cindy and magical tree ans--&gt;sure!
+ans--&gt;let's hear cindy and magical tree from kidloland stories
+ans--&gt;that was fun!
+ans--&gt;wanna listen to another one? miko.storytelling.story "><td class="wrap">Can you play Cindy and Magical Tree story</td><td class="wrap">Cindy and Magical Tree</td><td class="wrap">Ans--&gt;Sure!
+Ans--&gt;Let's hear Cindy and Magical Tree from Kidloland Stories
+Ans--&gt;That was fun!
+Ans--&gt;Wanna listen to another one?</td><td>MIKO.STORYTELLING.STORY</td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="PASS" data-search="can you play sun and wind story sun and wind ans--&gt;sure!
+ans--&gt;let's hear sun and wind from kidloland stories
+ans--&gt;that was great!
+ans--&gt;wanna listen to another one? miko.storytelling.story "><td class="wrap">Can you play Sun and Wind story</td><td class="wrap">Sun and Wind</td><td class="wrap">Ans--&gt;Sure!
+Ans--&gt;Let's hear Sun and Wind from Kidloland Stories
+Ans--&gt;That was great!
+Ans--&gt;Wanna listen to another one?</td><td>MIKO.STORYTELLING.STORY</td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="PASS" data-search="can you play bear and travelers story bear and travelers ans--&gt;you got it!
+ans--&gt;let's hear bear and travelers from kidloland stories
+ans--&gt;that was fun!
+ans--&gt;wanna listen to another one? miko.storytelling.story "><td class="wrap">Can you play Bear and Travelers story</td><td class="wrap">Bear and Travelers</td><td class="wrap">Ans--&gt;You got it!
+Ans--&gt;Let's hear Bear and Travelers from Kidloland Stories
+Ans--&gt;That was fun!
+Ans--&gt;Wanna listen to another one?</td><td>MIKO.STORYTELLING.STORY</td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="PASS" data-search="can you play midas and golden touch story midas and golden touch ans--&gt;you got it!
+ans--&gt;let's hear midas and golden touch from kidloland stories
+ans--&gt;that was fun!
+ans--&gt;wanna listen to another one? miko.storytelling.story "><td class="wrap">Can you play Midas and Golden Touch story</td><td class="wrap">Midas and Golden Touch</td><td class="wrap">Ans--&gt;You got it!
+Ans--&gt;Let's hear Midas and Golden Touch from Kidloland Stories
+Ans--&gt;That was fun!
+Ans--&gt;Wanna listen to another one?</td><td>MIKO.STORYTELLING.STORY</td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="PASS" data-search="can you play frog prince story frog prince ans--&gt;you got it!
+ans--&gt;let's hear frog prince from kidloland stories
+ans--&gt;that was fun!
+ans--&gt;wanna listen to another one? miko.storytelling.story "><td class="wrap">Can you play Frog Prince story</td><td class="wrap">Frog Prince</td><td class="wrap">Ans--&gt;You got it!
+Ans--&gt;Let's hear Frog Prince from Kidloland Stories
+Ans--&gt;That was fun!
+Ans--&gt;Wanna listen to another one?</td><td>MIKO.STORYTELLING.STORY</td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="PASS" data-search="can you play giant turnip story giant turnip ans--&gt;sure!
+ans--&gt;let's hear giant turnip from kidloland stories
+ans--&gt;that was fun!
+ans--&gt;wanna listen to another one? miko.storytelling.story "><td class="wrap">Can you play Giant Turnip story</td><td class="wrap">Giant Turnip</td><td class="wrap">Ans--&gt;Sure!
+Ans--&gt;Let's hear Giant Turnip from Kidloland Stories
+Ans--&gt;That was fun!
+Ans--&gt;Wanna listen to another one?</td><td>MIKO.STORYTELLING.STORY</td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="PASS" data-search="can you play a princess for a day story a princess for a day ans--&gt;you got it!
+ans--&gt;let's hear a princess for a day from kidloland stories
+ans--&gt;that was fun!
+ans--&gt;wanna listen to another one? miko.storytelling.story "><td class="wrap">Can you play A Princess for a Day story</td><td class="wrap">A Princess for a Day</td><td class="wrap">Ans--&gt;You got it!
+Ans--&gt;Let's hear A Princess for a Day from Kidloland Stories
+Ans--&gt;That was fun!
+Ans--&gt;Wanna listen to another one?</td><td>MIKO.STORYTELLING.STORY</td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="PASS" data-search="can you play bundle of sticks story bundle of sticks ans--&gt;sure!
+ans--&gt;let's hear bundle of sticks from kidloland stories
+ans--&gt;that was fun!
+ans--&gt;wanna listen to another one? miko.storytelling.story "><td class="wrap">Can you play Bundle of Sticks story</td><td class="wrap">Bundle of Sticks</td><td class="wrap">Ans--&gt;Sure!
+Ans--&gt;Let's hear Bundle of Sticks from Kidloland Stories
+Ans--&gt;That was fun!
+Ans--&gt;Wanna listen to another one?</td><td>MIKO.STORYTELLING.STORY</td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="PASS" data-search="can you play roger the reindeer story roger the reindeer ans--&gt;you got it!
+ans--&gt;let's hear roger the reindeer from sweet cherry publishing
+ans--&gt;that was great!
+ans--&gt;wanna listen to another one? miko.storytelling.story "><td class="wrap">Can you play Roger the Reindeer story</td><td class="wrap">Roger the Reindeer</td><td class="wrap">Ans--&gt;You got it!
+Ans--&gt;Let's hear Roger the Reindeer from Sweet Cherry Publishing
+Ans--&gt;That was great!
+Ans--&gt;Wanna listen to another one?</td><td>MIKO.STORYTELLING.STORY</td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="PASS" data-search="can you play robin's london trip story robin's london trip ans--&gt;you got it!
+ans--&gt;let's hear robin's london trip from sweet cherry publishing
+ans--&gt;that was great!
+ans--&gt;wanna listen to another one? miko.storytelling.story "><td class="wrap">Can you play Robin's London Trip story</td><td class="wrap">Robin's London Trip</td><td class="wrap">Ans--&gt;You got it!
+Ans--&gt;Let's hear Robin's London Trip from Sweet Cherry Publishing
+Ans--&gt;That was great!
+Ans--&gt;Wanna listen to another one?</td><td>MIKO.STORYTELLING.STORY</td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="PASS" data-search="can you play robin's venice trip story robin's venice trip ans--&gt;you got it!
+ans--&gt;let's hear robin's venice trip from sweet cherry publishing
+ans--&gt;that was fun!
+ans--&gt;wanna listen to another one? miko.storytelling.story "><td class="wrap">Can you play Robin's Venice Trip story</td><td class="wrap">Robin's Venice Trip</td><td class="wrap">Ans--&gt;You got it!
+Ans--&gt;Let's hear Robin's Venice Trip from Sweet Cherry Publishing
+Ans--&gt;That was fun!
+Ans--&gt;Wanna listen to another one?</td><td>MIKO.STORYTELLING.STORY</td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="PASS" data-search="can you play robin's rio trip story robin's rio trip ans--&gt;you got it!
+ans--&gt;let's hear robin's rio trip from sweet cherry publishing
+ans--&gt;that was great!
+ans--&gt;wanna listen to another one? miko.storytelling.story "><td class="wrap">Can you play Robin's Rio Trip story</td><td class="wrap">Robin's Rio Trip</td><td class="wrap">Ans--&gt;You got it!
+Ans--&gt;Let's hear Robin's Rio Trip from Sweet Cherry Publishing
+Ans--&gt;That was great!
+Ans--&gt;Wanna listen to another one?</td><td>MIKO.STORYTELLING.STORY</td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="PASS" data-search="can you play robin's petersburg trip story robin's petersburg trip ans--&gt;sure!
+ans--&gt;let's hear robin's petersburg trip from sweet cherry publishing
+ans--&gt;that was fun!
+ans--&gt;wanna listen to another one? miko.storytelling.story "><td class="wrap">Can you play Robin's Petersburg Trip story</td><td class="wrap">Robin's Petersburg Trip</td><td class="wrap">Ans--&gt;Sure!
+Ans--&gt;Let's hear Robin's Petersburg Trip from Sweet Cherry Publishing
+Ans--&gt;That was fun!
+Ans--&gt;Wanna listen to another one?</td><td>MIKO.STORYTELLING.STORY</td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="PASS" data-search="can you play leon the lion story leon the lion ans--&gt;sure!
+ans--&gt;let's hear leon the lion from sweet cherry publishing
+ans--&gt;that was great!
+ans--&gt;wanna listen to another one? miko.storytelling.story "><td class="wrap">Can you play Leon the Lion story</td><td class="wrap">Leon the Lion</td><td class="wrap">Ans--&gt;Sure!
+Ans--&gt;Let's hear Leon the Lion from Sweet Cherry Publishing
+Ans--&gt;That was great!
+Ans--&gt;Wanna listen to another one?</td><td>MIKO.STORYTELLING.STORY</td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="PASS" data-search="can you play gorilla and snuffles story gorilla and snuffles ans--&gt;you got it!
+ans--&gt;let's hear gorilla and snuffles from sweet cherry publishing
+ans--&gt;that was fun!
+ans--&gt;wanna listen to another one? miko.storytelling.story "><td class="wrap">Can you play Gorilla and Snuffles story</td><td class="wrap">Gorilla and Snuffles</td><td class="wrap">Ans--&gt;You got it!
+Ans--&gt;Let's hear Gorilla and Snuffles from Sweet Cherry Publishing
+Ans--&gt;That was fun!
+Ans--&gt;Wanna listen to another one?</td><td>MIKO.STORYTELLING.STORY</td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="PASS" data-search="can you play where monsters live story where monsters live ans--&gt;you got it!
+ans--&gt;let's hear where monsters live from disney
+ans--&gt;that was fun!
+ans--&gt;wanna listen to another one? miko.storytelling.story "><td class="wrap">Can you play Where Monsters Live story</td><td class="wrap">Where Monsters Live</td><td class="wrap">Ans--&gt;You got it!
+Ans--&gt;Let's hear Where Monsters Live from Disney
+Ans--&gt;That was fun!
+Ans--&gt;Wanna listen to another one?</td><td>MIKO.STORYTELLING.STORY</td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="PASS" data-search="can you play moana story moana ans--&gt;sure!
+ans--&gt;let's hear moana from disney
+ans--&gt;that was fun!
+ans--&gt;wanna listen to another one? miko.storytelling.story "><td class="wrap">Can you play Moana story</td><td class="wrap">Moana</td><td class="wrap">Ans--&gt;Sure!
+Ans--&gt;Let's hear Moana from Disney
+Ans--&gt;That was fun!
+Ans--&gt;Wanna listen to another one?</td><td>MIKO.STORYTELLING.STORY</td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="PASS" data-search="can you play quest for the heart story quest for the heart ans--&gt;you got it!
+ans--&gt;let's hear quest for the heart from disney
+ans--&gt;that was great!
+ans--&gt;wanna listen to another one? miko.storytelling.story "><td class="wrap">Can you play Quest For The Heart story</td><td class="wrap">Quest For The Heart</td><td class="wrap">Ans--&gt;You got it!
+Ans--&gt;Let's hear Quest For The Heart from Disney
+Ans--&gt;That was great!
+Ans--&gt;Wanna listen to another one?</td><td>MIKO.STORYTELLING.STORY</td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="PASS" data-search="can you play the elsa's gift story the elsa's gift ans--&gt;sure!
+ans--&gt;let's hear the elsa's gift from disney
+ans--&gt;that was great!
+ans--&gt;wanna listen to another one? miko.storytelling.story "><td class="wrap">Can you play The Elsa's Gift story</td><td class="wrap">The Elsa's Gift</td><td class="wrap">Ans--&gt;Sure!
+Ans--&gt;Let's hear The Elsa's Gift from Disney
+Ans--&gt;That was great!
+Ans--&gt;Wanna listen to another one?</td><td>MIKO.STORYTELLING.STORY</td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="PASS" data-search="can you play frozen story frozen ans--&gt;sure!
+ans--&gt;let's hear frozen from disney
+ans--&gt;that was fun!
+ans--&gt;wanna listen to another one? miko.storytelling.story "><td class="wrap">Can you play Frozen story</td><td class="wrap">Frozen</td><td class="wrap">Ans--&gt;Sure!
+Ans--&gt;Let's hear Frozen from Disney
+Ans--&gt;That was fun!
+Ans--&gt;Wanna listen to another one?</td><td>MIKO.STORYTELLING.STORY</td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="PASS" data-search="can you play anna &amp; elsa's childhood times story anna &amp; elsa's childhood times ans--&gt;you got it!
+ans--&gt;let's hear anna &amp; elsa's childhood times from disney
+ans--&gt;that was great!
+ans--&gt;wanna listen to another one? miko.storytelling.story "><td class="wrap">Can you play Anna &amp; Elsa's Childhood Times story</td><td class="wrap">Anna &amp; Elsa's Childhood Times</td><td class="wrap">Ans--&gt;You got it!
+Ans--&gt;Let's hear Anna &amp; Elsa's Childhood Times from Disney
+Ans--&gt;That was great!
+Ans--&gt;Wanna listen to another one?</td><td>MIKO.STORYTELLING.STORY</td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="PASS" data-search="can you play a dazzling day mix story a dazzling day mix ans--&gt;sure!
+ans--&gt;let's hear a dazzling day mix from disney
+ans--&gt;that was fun!
+ans--&gt;wanna listen to another one? miko.storytelling.story "><td class="wrap">Can you play A Dazzling Day Mix story</td><td class="wrap">A Dazzling Day Mix</td><td class="wrap">Ans--&gt;Sure!
+Ans--&gt;Let's hear A Dazzling Day Mix from Disney
+Ans--&gt;That was fun!
+Ans--&gt;Wanna listen to another one?</td><td>MIKO.STORYTELLING.STORY</td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="PASS" data-search="can you play simba story simba ans--&gt;you got it!
+ans--&gt;let's hear simba from disney
+ans--&gt;that was fun!
+ans--&gt;wanna listen to another one? miko.storytelling.story "><td class="wrap">Can you play Simba story</td><td class="wrap">Simba</td><td class="wrap">Ans--&gt;You got it!
+Ans--&gt;Let's hear Simba from Disney
+Ans--&gt;That was fun!
+Ans--&gt;Wanna listen to another one?</td><td>MIKO.STORYTELLING.STORY</td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="PASS" data-search="can you play toy story 3 story toy story 3 ans--&gt;sure!
+ans--&gt;let's hear toy story 3 from disney
+ans--&gt;that was fun!
+ans--&gt;wanna listen to another one? miko.storytelling.story "><td class="wrap">Can you play Toy Story 3 story</td><td class="wrap">Toy Story 3</td><td class="wrap">Ans--&gt;Sure!
+Ans--&gt;Let's hear Toy Story 3 from Disney
+Ans--&gt;That was fun!
+Ans--&gt;Wanna listen to another one?</td><td>MIKO.STORYTELLING.STORY</td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="PASS" data-search="can you play zootopia story zootopia ans--&gt;sure!
+ans--&gt;let's hear zootopia from disney
+ans--&gt;that was fun!
+ans--&gt;wanna listen to another one? miko.storytelling.story "><td class="wrap">Can you play Zootopia story</td><td class="wrap">Zootopia</td><td class="wrap">Ans--&gt;Sure!
+Ans--&gt;Let's hear Zootopia from Disney
+Ans--&gt;That was fun!
+Ans--&gt;Wanna listen to another one?</td><td>MIKO.STORYTELLING.STORY</td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="PASS" data-search="can you play the big case story the big case ans--&gt;you got it!
+ans--&gt;let's hear the big case from disney
+ans--&gt;that was great!
+ans--&gt;wanna listen to another one? miko.storytelling.story "><td class="wrap">Can you play The Big Case story</td><td class="wrap">The Big Case</td><td class="wrap">Ans--&gt;You got it!
+Ans--&gt;Let's hear The Big Case from Disney
+Ans--&gt;That was great!
+Ans--&gt;Wanna listen to another one?</td><td>MIKO.STORYTELLING.STORY</td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="PASS" data-search="can you play fight to the finish story fight to the finish ans--&gt;sure!
+ans--&gt;let's hear fight to the finish from disney
+ans--&gt;that was great!
+ans--&gt;wanna listen to another one? miko.storytelling.story "><td class="wrap">Can you play Fight To The Finish story</td><td class="wrap">Fight To The Finish</td><td class="wrap">Ans--&gt;Sure!
+Ans--&gt;Let's hear Fight To The Finish from Disney
+Ans--&gt;That was great!
+Ans--&gt;Wanna listen to another one?</td><td>MIKO.STORYTELLING.STORY</td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="PASS" data-search="can you play ufm story ufm ans--&gt;sure!
+ans--&gt;let's hear ufm from disney
+ans--&gt;that was great!
+ans--&gt;wanna listen to another one? miko.storytelling.story "><td class="wrap">Can you play UFM story</td><td class="wrap">UFM</td><td class="wrap">Ans--&gt;Sure!
+Ans--&gt;Let's hear UFM from Disney
+Ans--&gt;That was great!
+Ans--&gt;Wanna listen to another one?</td><td>MIKO.STORYTELLING.STORY</td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="PASS" data-search="can you play cars story cars ans--&gt;you got it!
+ans--&gt;let's hear cars from disney
+ans--&gt;that was fun!
+ans--&gt;wanna listen to another one? miko.storytelling.story "><td class="wrap">Can you play Cars story</td><td class="wrap">Cars</td><td class="wrap">Ans--&gt;You got it!
+Ans--&gt;Let's hear Cars from Disney
+Ans--&gt;That was fun!
+Ans--&gt;Wanna listen to another one?</td><td>MIKO.STORYTELLING.STORY</td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="PASS" data-search="can you play coco story coco ans--&gt;you got it!
+ans--&gt;let's hear coco from disney
+ans--&gt;that was fun!
+ans--&gt;wanna listen to another one? miko.storytelling.story "><td class="wrap">Can you play COCO story</td><td class="wrap">COCO</td><td class="wrap">Ans--&gt;You got it!
+Ans--&gt;Let's hear COCO from Disney
+Ans--&gt;That was fun!
+Ans--&gt;Wanna listen to another one?</td><td>MIKO.STORYTELLING.STORY</td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="PASS" data-search="can you play miguel and the amazing alebrijes story miguel and the amazing alebrijes ans--&gt;you got it!
+ans--&gt;let's hear miguel and the amazing alebrijes from disney
+ans--&gt;that was great!
+ans--&gt;wanna listen to another one? miko.storytelling.story "><td class="wrap">Can you play Miguel And The Amazing Alebrijes story</td><td class="wrap">Miguel And The Amazing Alebrijes</td><td class="wrap">Ans--&gt;You got it!
+Ans--&gt;Let's hear Miguel And The Amazing Alebrijes from Disney
+Ans--&gt;That was great!
+Ans--&gt;Wanna listen to another one?</td><td>MIKO.STORYTELLING.STORY</td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="PASS" data-search="can you play finding dory story finding dory ans--&gt;you got it!
+ans--&gt;let's hear finding dory from disney
+ans--&gt;that was great!
+ans--&gt;wanna listen to another one? miko.storytelling.story "><td class="wrap">Can you play Finding Dory story</td><td class="wrap">Finding Dory</td><td class="wrap">Ans--&gt;You got it!
+Ans--&gt;Let's hear Finding Dory from Disney
+Ans--&gt;That was great!
+Ans--&gt;Wanna listen to another one?</td><td>MIKO.STORYTELLING.STORY</td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="PASS" data-search="can you play snow white and seven dwarfs story snow white and seven dwarfs ans--&gt;you got it!
+ans--&gt;let's hear snow white and seven dwarfs from disney
+ans--&gt;that was fun!
+ans--&gt;wanna listen to another one? miko.storytelling.story "><td class="wrap">Can you play Snow White and Seven Dwarfs story</td><td class="wrap">Snow White and Seven Dwarfs</td><td class="wrap">Ans--&gt;You got it!
+Ans--&gt;Let's hear Snow White and Seven Dwarfs from Disney
+Ans--&gt;That was fun!
+Ans--&gt;Wanna listen to another one?</td><td>MIKO.STORYTELLING.STORY</td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="PASS" data-search="can you play aladdin story aladdin ans--&gt;you got it!
+ans--&gt;let's hear aladdin from disney
+ans--&gt;that was fun!
+ans--&gt;wanna listen to another one? miko.storytelling.story "><td class="wrap">Can you play Aladdin story</td><td class="wrap">Aladdin</td><td class="wrap">Ans--&gt;You got it!
+Ans--&gt;Let's hear Aladdin from Disney
+Ans--&gt;That was fun!
+Ans--&gt;Wanna listen to another one?</td><td>MIKO.STORYTELLING.STORY</td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="PASS" data-search="can you play welcome to headquarters story welcome to headquarters ans--&gt;sure!
+ans--&gt;let's hear welcome to headquarters from disney
+ans--&gt;that was great!
+ans--&gt;wanna listen to another one? miko.storytelling.story "><td class="wrap">Can you play Welcome To Headquarters story</td><td class="wrap">Welcome To Headquarters</td><td class="wrap">Ans--&gt;Sure!
+Ans--&gt;Let's hear Welcome To Headquarters from Disney
+Ans--&gt;That was great!
+Ans--&gt;Wanna listen to another one?</td><td>MIKO.STORYTELLING.STORY</td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="PASS" data-search="can you play hola mariachi story hola mariachi ans--&gt;sure!
+ans--&gt;let's hear hola mariachi from lets go luna
+ans--&gt;that was fun!
+ans--&gt;wanna listen to another one? miko.storytelling.story "><td class="wrap">Can you play Hola Mariachi story</td><td class="wrap">Hola Mariachi</td><td class="wrap">Ans--&gt;Sure!
+Ans--&gt;Let's hear Hola Mariachi from Lets go Luna
+Ans--&gt;That was fun!
+Ans--&gt;Wanna listen to another one?</td><td>MIKO.STORYTELLING.STORY</td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="PASS" data-search="can you play what’s the big idea? story what’s the big idea? ans--&gt;you got it!
+ans--&gt;let's hear what’s the big idea? from lets go luna
+ans--&gt;that was great!
+ans--&gt;wanna listen to another one? miko.storytelling.story "><td class="wrap">Can you play What’s the Big Idea? story</td><td class="wrap">What’s the Big Idea?</td><td class="wrap">Ans--&gt;You got it!
+Ans--&gt;Let's hear What’s the Big Idea? from Lets go Luna
+Ans--&gt;That was great!
+Ans--&gt;Wanna listen to another one?</td><td>MIKO.STORYTELLING.STORY</td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="PASS" data-search="can you play lullaby for baby vlad story lullaby for baby vlad ans--&gt;sure!
+ans--&gt;let's hear lullaby for baby vlad from lets go luna
+ans--&gt;that was great!
+ans--&gt;wanna listen to another one? miko.storytelling.story "><td class="wrap">Can you play Lullaby for Baby Vlad story</td><td class="wrap">Lullaby for Baby Vlad</td><td class="wrap">Ans--&gt;Sure!
+Ans--&gt;Let's hear Lullaby for Baby Vlad from Lets go Luna
+Ans--&gt;That was great!
+Ans--&gt;Wanna listen to another one?</td><td>MIKO.STORYTELLING.STORY</td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="PASS" data-search="can you play you froze my shorts story you froze my shorts ans--&gt;you got it!
+ans--&gt;let's hear you froze my shorts from lets go luna
+ans--&gt;that was great!
+ans--&gt;wanna listen to another one? miko.storytelling.story "><td class="wrap">Can you play You Froze My Shorts story</td><td class="wrap">You Froze My Shorts</td><td class="wrap">Ans--&gt;You got it!
+Ans--&gt;Let's hear You Froze My Shorts from Lets go Luna
+Ans--&gt;That was great!
+Ans--&gt;Wanna listen to another one?</td><td>MIKO.STORYTELLING.STORY</td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="PASS" data-search="can you play bob the plant story bob the plant ans--&gt;sure!
+ans--&gt;let's hear bob the plant from lets go luna
+ans--&gt;that was fun!
+ans--&gt;wanna listen to another one? miko.storytelling.story "><td class="wrap">Can you play Bob the Plant story</td><td class="wrap">Bob the Plant</td><td class="wrap">Ans--&gt;Sure!
+Ans--&gt;Let's hear Bob the Plant from Lets go Luna
+Ans--&gt;That was fun!
+Ans--&gt;Wanna listen to another one?</td><td>MIKO.STORYTELLING.STORY</td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="PASS" data-search="can you play big dig story big dig ans--&gt;sure!
+ans--&gt;let's hear big dig from lets go luna
+ans--&gt;that was great!
+ans--&gt;wanna listen to another one? miko.storytelling.story "><td class="wrap">Can you play Big Dig story</td><td class="wrap">Big Dig</td><td class="wrap">Ans--&gt;Sure!
+Ans--&gt;Let's hear Big Dig from Lets go Luna
+Ans--&gt;That was great!
+Ans--&gt;Wanna listen to another one?</td><td>MIKO.STORYTELLING.STORY</td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="PASS" data-search="can you play she is the moon of moons story she is the moon of moons ans--&gt;sure!
+ans--&gt;let's hear she is the moon of moons from lets go luna
+ans--&gt;that was great!
+ans--&gt;wanna listen to another one? miko.storytelling.story "><td class="wrap">Can you play She Is the Moon of Moons story</td><td class="wrap">She Is the Moon of Moons</td><td class="wrap">Ans--&gt;Sure!
+Ans--&gt;Let's hear She Is the Moon of Moons from Lets go Luna
+Ans--&gt;That was great!
+Ans--&gt;Wanna listen to another one?</td><td>MIKO.STORYTELLING.STORY</td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="PASS" data-search="can you play hoopin’ hopper story hoopin’ hopper ans--&gt;sure!
+ans--&gt;let's hear hoopin’ hopper from lets go luna
+ans--&gt;that was great!
+ans--&gt;wanna listen to another one? miko.storytelling.story "><td class="wrap">Can you play Hoopin’ Hopper story</td><td class="wrap">Hoopin’ Hopper</td><td class="wrap">Ans--&gt;Sure!
+Ans--&gt;Let's hear Hoopin’ Hopper from Lets go Luna
+Ans--&gt;That was great!
+Ans--&gt;Wanna listen to another one?</td><td>MIKO.STORYTELLING.STORY</td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="PASS" data-search="can you play speaking wigglewalker story speaking wigglewalker ans--&gt;sure!
+ans--&gt;let's hear speaking wigglewalker from lets go luna
+ans--&gt;that was fun!
+ans--&gt;wanna listen to another one? miko.storytelling.story "><td class="wrap">Can you play Speaking Wigglewalker story</td><td class="wrap">Speaking Wigglewalker</td><td class="wrap">Ans--&gt;Sure!
+Ans--&gt;Let's hear Speaking Wigglewalker from Lets go Luna
+Ans--&gt;That was fun!
+Ans--&gt;Wanna listen to another one?</td><td>MIKO.STORYTELLING.STORY</td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="PASS" data-search="can you play queen for a day story queen for a day ans--&gt;you got it!
+ans--&gt;let's hear queen for a day from lets go luna
+ans--&gt;that was great!
+ans--&gt;wanna listen to another one? miko.storytelling.story "><td class="wrap">Can you play Queen for a Day story</td><td class="wrap">Queen for a Day</td><td class="wrap">Ans--&gt;You got it!
+Ans--&gt;Let's hear Queen for a Day from Lets go Luna
+Ans--&gt;That was great!
+Ans--&gt;Wanna listen to another one?</td><td>MIKO.STORYTELLING.STORY</td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="PASS" data-search="can you play are you eating something red? story are you eating something red? ans--&gt;you got it!
+ans--&gt;let's hear are you eating something red? from vooks
+ans--&gt;that was great!
+ans--&gt;wanna listen to another one? miko.storytelling.story "><td class="wrap">Can you play Are You Eating Something Red? story</td><td class="wrap">Are You Eating Something Red?</td><td class="wrap">Ans--&gt;You got it!
+Ans--&gt;Let's hear Are You Eating Something Red? from Vooks
+Ans--&gt;That was great!
+Ans--&gt;Wanna listen to another one?</td><td>MIKO.STORYTELLING.STORY</td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="PASS" data-search="can you play harry bear and friends: opposites story harry bear and friends: opposites ans--&gt;sure!
+ans--&gt;let's hear harry bear and friends: opposites from vooks
+ans--&gt;that was great!
+ans--&gt;wanna listen to another one? miko.storytelling.story "><td class="wrap">Can you play Harry Bear and Friends: Opposites story</td><td class="wrap">Harry Bear and Friends: Opposites</td><td class="wrap">Ans--&gt;Sure!
+Ans--&gt;Let's hear Harry Bear and Friends: Opposites from Vooks
+Ans--&gt;That was great!
+Ans--&gt;Wanna listen to another one?</td><td>MIKO.STORYTELLING.STORY</td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="PASS" data-search="can you play be big! beatrice’s first day of first grade story be big! beatrice’s first day of first grade ans--&gt;you got it!
+ans--&gt;let's hear be big! beatrice’s first day of first grade from vooks
+ans--&gt;that was fun!
+ans--&gt;wanna listen to another one? miko.storytelling.story "><td class="wrap">Can you play Be Big! Beatrice’s First Day of First Grade story</td><td class="wrap">Be Big! Beatrice’s First Day of First Grade</td><td class="wrap">Ans--&gt;You got it!
+Ans--&gt;Let's hear Be Big! Beatrice’s First Day of First Grade from Vooks
+Ans--&gt;That was fun!
+Ans--&gt;Wanna listen to another one?</td><td>MIKO.STORYTELLING.STORY</td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="PASS" data-search="can you play little craig: balloons and cake story little craig: balloons and cake ans--&gt;you got it!
+ans--&gt;let's hear little craig: balloons and cake from vooks
+ans--&gt;that was fun!
+ans--&gt;wanna listen to another one? miko.storytelling.story "><td class="wrap">Can you play Little Craig: Balloons and Cake story</td><td class="wrap">Little Craig: Balloons and Cake</td><td class="wrap">Ans--&gt;You got it!
+Ans--&gt;Let's hear Little Craig: Balloons and Cake from Vooks
+Ans--&gt;That was fun!
+Ans--&gt;Wanna listen to another one?</td><td>MIKO.STORYTELLING.STORY</td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="PASS" data-search="can you play buzzy’s big bedtime book story buzzy’s big bedtime book ans--&gt;sure!
+ans--&gt;let's hear buzzy’s big bedtime book from vooks
+ans--&gt;that was great!
+ans--&gt;wanna listen to another one? miko.storytelling.story "><td class="wrap">Can you play Buzzy’s Big Bedtime Book story</td><td class="wrap">Buzzy’s Big Bedtime Book</td><td class="wrap">Ans--&gt;Sure!
+Ans--&gt;Let's hear Buzzy’s Big Bedtime Book from Vooks
+Ans--&gt;That was great!
+Ans--&gt;Wanna listen to another one?</td><td>MIKO.STORYTELLING.STORY</td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="PASS" data-search="can you play buzzy’s boo-boo story buzzy’s boo-boo ans--&gt;you got it!
+ans--&gt;let's hear buzzy’s boo-boo from vooks
+ans--&gt;that was fun!
+ans--&gt;wanna listen to another one? miko.storytelling.story "><td class="wrap">Can you play Buzzy’s Boo-Boo story</td><td class="wrap">Buzzy’s Boo-Boo</td><td class="wrap">Ans--&gt;You got it!
+Ans--&gt;Let's hear Buzzy’s Boo-Boo from Vooks
+Ans--&gt;That was fun!
+Ans--&gt;Wanna listen to another one?</td><td>MIKO.STORYTELLING.STORY</td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="PASS" data-search="can you play fox and the last piece of pie story fox and the last piece of pie ans--&gt;sure!
+ans--&gt;let's hear fox and the last piece of pie from vooks
+ans--&gt;that was fun!
+ans--&gt;wanna listen to another one? miko.storytelling.story "><td class="wrap">Can you play Fox and the Last Piece of Pie story</td><td class="wrap">Fox and the Last Piece of Pie</td><td class="wrap">Ans--&gt;Sure!
+Ans--&gt;Let's hear Fox and the Last Piece of Pie from Vooks
+Ans--&gt;That was fun!
+Ans--&gt;Wanna listen to another one?</td><td>MIKO.STORYTELLING.STORY</td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="PASS" data-search="can you play happy day story happy day ans--&gt;you got it!
+ans--&gt;let's hear happy day from vooks
+ans--&gt;that was fun!
+ans--&gt;wanna listen to another one? miko.storytelling.story "><td class="wrap">Can you play Happy Day story</td><td class="wrap">Happy Day</td><td class="wrap">Ans--&gt;You got it!
+Ans--&gt;Let's hear Happy Day from Vooks
+Ans--&gt;That was fun!
+Ans--&gt;Wanna listen to another one?</td><td>MIKO.STORYTELLING.STORY</td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="PASS" data-search="can you play i am story i am ans--&gt;sure!
+ans--&gt;let's hear i am from vooks
+ans--&gt;that was great!
+ans--&gt;wanna listen to another one? miko.storytelling.story "><td class="wrap">Can you play I Am story</td><td class="wrap">I Am</td><td class="wrap">Ans--&gt;Sure!
+Ans--&gt;Let's hear I Am from Vooks
+Ans--&gt;That was great!
+Ans--&gt;Wanna listen to another one?</td><td>MIKO.STORYTELLING.STORY</td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="PASS" data-search="can you play i dig bathtime story i dig bathtime ans--&gt;sure!
+ans--&gt;let's hear i dig bathtime from vooks
+ans--&gt;that was great!
+ans--&gt;wanna listen to another one? miko.storytelling.story "><td class="wrap">Can you play I Dig Bathtime story</td><td class="wrap">I Dig Bathtime</td><td class="wrap">Ans--&gt;Sure!
+Ans--&gt;Let's hear I Dig Bathtime from Vooks
+Ans--&gt;That was great!
+Ans--&gt;Wanna listen to another one?</td><td>MIKO.STORYTELLING.STORY</td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="PASS" data-search="can you play i want to be big! story i want to be big! ans--&gt;sure!
+ans--&gt;let's hear i want to be big! from vooks
+ans--&gt;that was great!
+ans--&gt;wanna listen to another one? miko.storytelling.story "><td class="wrap">Can you play I Want to Be Big! story</td><td class="wrap">I Want to Be Big!</td><td class="wrap">Ans--&gt;Sure!
+Ans--&gt;Let's hear I Want to Be Big! from Vooks
+Ans--&gt;That was great!
+Ans--&gt;Wanna listen to another one?</td><td>MIKO.STORYTELLING.STORY</td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="PASS" data-search="can you play it’s time to say goodnight! story it’s time to say goodnight! ans--&gt;you got it!
+ans--&gt;let's hear it’s time to say goodnight! from vooks
+ans--&gt;that was fun!
+ans--&gt;wanna listen to another one? miko.storytelling.story "><td class="wrap">Can you play It’s Time to Say Goodnight! story</td><td class="wrap">It’s Time to Say Goodnight!</td><td class="wrap">Ans--&gt;You got it!
+Ans--&gt;Let's hear It’s Time to Say Goodnight! from Vooks
+Ans--&gt;That was fun!
+Ans--&gt;Wanna listen to another one?</td><td>MIKO.STORYTELLING.STORY</td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="PASS" data-search="can you play let’s be friends story let’s be friends ans--&gt;you got it!
+ans--&gt;let's hear let’s be friends from vooks
+ans--&gt;that was fun!
+ans--&gt;wanna listen to another one? miko.storytelling.story "><td class="wrap">Can you play Let’s Be Friends story</td><td class="wrap">Let’s Be Friends</td><td class="wrap">Ans--&gt;You got it!
+Ans--&gt;Let's hear Let’s Be Friends from Vooks
+Ans--&gt;That was fun!
+Ans--&gt;Wanna listen to another one?</td><td>MIKO.STORYTELLING.STORY</td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="PASS" data-search="can you play nom nom shapes story nom nom shapes ans--&gt;sure!
+ans--&gt;let's hear nom nom shapes from vooks
+ans--&gt;that was great!
+ans--&gt;wanna listen to another one? miko.storytelling.story "><td class="wrap">Can you play Nom Nom Shapes story</td><td class="wrap">Nom Nom Shapes</td><td class="wrap">Ans--&gt;Sure!
+Ans--&gt;Let's hear Nom Nom Shapes from Vooks
+Ans--&gt;That was great!
+Ans--&gt;Wanna listen to another one?</td><td>MIKO.STORYTELLING.STORY</td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="FAIL" data-search="can you play simms taback’s dinosaurs story simms taback’s dinosaurs ans--&gt;sure!
+ans--&gt;it's story time!
+ans--&gt;let's hear miguel and the amazing alebrijes from disney
+ans--&gt;that was fun!
+ans--&gt;wanna listen to another one?  none of the expected phrases found: simms taback’s dinosaurs"><td class="wrap">Can you play Simms Taback’s Dinosaurs story</td><td class="wrap">Simms Taback’s Dinosaurs</td><td class="wrap">Ans--&gt;Sure!
+Ans--&gt;It's story time!
+Ans--&gt;Let's hear Miguel And The Amazing Alebrijes from Disney
+Ans--&gt;That was fun!
+Ans--&gt;Wanna listen to another one?</td><td></td><td><span class="badge fail">FAIL</span></td><td class="wrap">None of the expected phrases found: Simms Taback’s Dinosaurs</td></tr>
+<tr data-status="PASS" data-search="can you play opposites in the park story opposites in the park ans--&gt;you got it!
+ans--&gt;let's hear opposites in the park from vooks
+ans--&gt;that was fun!
+ans--&gt;wanna listen to another one? miko.storytelling.story "><td class="wrap">Can you play Opposites in the Park story</td><td class="wrap">Opposites in the Park</td><td class="wrap">Ans--&gt;You got it!
+Ans--&gt;Let's hear Opposites in the Park from Vooks
+Ans--&gt;That was fun!
+Ans--&gt;Wanna listen to another one?</td><td>MIKO.STORYTELLING.STORY</td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="PASS" data-search="can you play pond party – a forest friends book story pond party – a forest friends book ans--&gt;sure!
+ans--&gt;let's hear pond party – a forest friends book from vooks
+ans--&gt;that was great!
+ans--&gt;wanna listen to another one? miko.storytelling.story "><td class="wrap">Can you play Pond Party – A Forest Friends Book story</td><td class="wrap">Pond Party – A Forest Friends Book</td><td class="wrap">Ans--&gt;Sure!
+Ans--&gt;Let's hear Pond Party – A Forest Friends Book from Vooks
+Ans--&gt;That was great!
+Ans--&gt;Wanna listen to another one?</td><td>MIKO.STORYTELLING.STORY</td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="PASS" data-search="can you play puppy is lost story puppy is lost ans--&gt;you got it!
+ans--&gt;let's hear puppy is lost from vooks
+ans--&gt;that was fun!
+ans--&gt;wanna listen to another one? miko.storytelling.story "><td class="wrap">Can you play Puppy is Lost story</td><td class="wrap">Puppy is Lost</td><td class="wrap">Ans--&gt;You got it!
+Ans--&gt;Let's hear Puppy is Lost from Vooks
+Ans--&gt;That was fun!
+Ans--&gt;Wanna listen to another one?</td><td>MIKO.STORYTELLING.STORY</td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="FAIL" data-search="can you play simms taback’s safari animals story simms taback’s safari animals ans--&gt;sure!
+ans--&gt;let me get my safari hat!
+ans--&gt;there are so many amazing animals out there! i am curious to know, which one is your favorite? miko.storytelling.story none of the expected phrases found: simms taback’s safari animals"><td class="wrap">Can you play Simms Taback’s Safari Animals story</td><td class="wrap">Simms Taback’s Safari Animals</td><td class="wrap">Ans--&gt;Sure!
+Ans--&gt;Let me get my Safari hat!
+Ans--&gt;There are so many amazing animals out there! I am curious to know, which one is your favorite?</td><td>MIKO.STORYTELLING.STORY</td><td><span class="badge fail">FAIL</span></td><td class="wrap">None of the expected phrases found: Simms Taback’s Safari Animals</td></tr>
+<tr data-status="PASS" data-search="can you play stop and go story stop and go ans--&gt;you got it!
+ans--&gt;let's hear stop and go from vooks
+ans--&gt;that was great!
+ans--&gt;wanna listen to another one? miko.storytelling.story "><td class="wrap">Can you play Stop and Go story</td><td class="wrap">Stop and Go</td><td class="wrap">Ans--&gt;You got it!
+Ans--&gt;Let's hear Stop and Go from Vooks
+Ans--&gt;That was great!
+Ans--&gt;Wanna listen to another one?</td><td>MIKO.STORYTELLING.STORY</td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="PASS" data-search="can you play the best seat story the best seat ans--&gt;you got it!
+ans--&gt;let's hear the best seat from vooks
+ans--&gt;that was great!
+ans--&gt;wanna listen to another one? miko.storytelling.story "><td class="wrap">Can you play The Best Seat story</td><td class="wrap">The Best Seat</td><td class="wrap">Ans--&gt;You got it!
+Ans--&gt;Let's hear The Best Seat from Vooks
+Ans--&gt;That was great!
+Ans--&gt;Wanna listen to another one?</td><td>MIKO.STORYTELLING.STORY</td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="PASS" data-search="can you play the lion and the beetle story the lion and the beetle ans--&gt;you got it!
+ans--&gt;let's hear the lion and the beetle from vooks
+ans--&gt;that was fun!
+ans--&gt;wanna listen to another one? miko.storytelling.story "><td class="wrap">Can you play The Lion and the Beetle story</td><td class="wrap">The Lion and the Beetle</td><td class="wrap">Ans--&gt;You got it!
+Ans--&gt;Let's hear The Lion and the Beetle from Vooks
+Ans--&gt;That was fun!
+Ans--&gt;Wanna listen to another one?</td><td>MIKO.STORYTELLING.STORY</td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="PASS" data-search="can you play the little i who lost his dot story the little i who lost his dot ans--&gt;you got it!
+ans--&gt;let's hear the little i who lost his dot from vooks
+ans--&gt;that was great!
+ans--&gt;wanna listen to another one? miko.storytelling.story "><td class="wrap">Can you play The Little i Who Lost His Dot story</td><td class="wrap">The Little i Who Lost His Dot</td><td class="wrap">Ans--&gt;You got it!
+Ans--&gt;Let's hear The Little i Who Lost His Dot from Vooks
+Ans--&gt;That was great!
+Ans--&gt;Wanna listen to another one?</td><td>MIKO.STORYTELLING.STORY</td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="PASS" data-search="can you play the mozzie with a sharp snozzie story the mozzie with a sharp snozzie ans--&gt;you got it!
+ans--&gt;let's hear the mozzie with a sharp snozzie from vooks
+ans--&gt;that was great!
+ans--&gt;wanna listen to another one? miko.storytelling.story "><td class="wrap">Can you play The Mozzie with a Sharp Snozzie story</td><td class="wrap">The Mozzie with a Sharp Snozzie</td><td class="wrap">Ans--&gt;You got it!
+Ans--&gt;Let's hear The Mozzie with a Sharp Snozzie from Vooks
+Ans--&gt;That was great!
+Ans--&gt;Wanna listen to another one?</td><td>MIKO.STORYTELLING.STORY</td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="PASS" data-search="can you play under the sea 1, 2, 3 story under the sea 1, 2, 3 ans--&gt;you got it!
+ans--&gt;let's hear under the sea 1, 2, 3 from vooks
+ans--&gt;that was great!
+ans--&gt;wanna listen to another one? miko.storytelling.story "><td class="wrap">Can you play Under the Sea 1, 2, 3 story</td><td class="wrap">Under the Sea 1, 2, 3</td><td class="wrap">Ans--&gt;You got it!
+Ans--&gt;Let's hear Under the Sea 1, 2, 3 from Vooks
+Ans--&gt;That was great!
+Ans--&gt;Wanna listen to another one?</td><td>MIKO.STORYTELLING.STORY</td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="PASS" data-search="can you play unicorn and horse story unicorn and horse ans--&gt;sure!
+ans--&gt;let's hear unicorn (and horse) from vooks
+ans--&gt;that was great!
+ans--&gt;wanna listen to another one? miko.storytelling.story "><td class="wrap">Can you play Unicorn and Horse story</td><td class="wrap">Unicorn and Horse</td><td class="wrap">Ans--&gt;Sure!
+Ans--&gt;Let's hear Unicorn (and Horse) from Vooks
+Ans--&gt;That was great!
+Ans--&gt;Wanna listen to another one?</td><td>MIKO.STORYTELLING.STORY</td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="PASS" data-search="can you play waffles in the sand story waffles in the sand ans--&gt;sure!
+ans--&gt;let's hear waffles in the sand from vooks
+ans--&gt;that was fun!
+ans--&gt;wanna listen to another one? miko.storytelling.story "><td class="wrap">Can you play Waffles In The Sand story</td><td class="wrap">Waffles In The Sand</td><td class="wrap">Ans--&gt;Sure!
+Ans--&gt;Let's hear Waffles In The Sand from Vooks
+Ans--&gt;That was fun!
+Ans--&gt;Wanna listen to another one?</td><td>MIKO.STORYTELLING.STORY</td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="PASS" data-search="can you play buzzy’s balloon story buzzy’s balloon ans--&gt;you got it!
+ans--&gt;let's hear buzzy’s balloon from vooks
+ans--&gt;that was fun!
+ans--&gt;wanna listen to another one? miko.storytelling.story "><td class="wrap">Can you play Buzzy’s Balloon story</td><td class="wrap">Buzzy’s Balloon</td><td class="wrap">Ans--&gt;You got it!
+Ans--&gt;Let's hear Buzzy’s Balloon from Vooks
+Ans--&gt;That was fun!
+Ans--&gt;Wanna listen to another one?</td><td>MIKO.STORYTELLING.STORY</td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="PASS" data-search="can you play landon rides the subway story landon rides the subway ans--&gt;you got it!
+ans--&gt;let's hear landon rides the subway from vooks
+ans--&gt;that was great!
+ans--&gt;wanna listen to another one? miko.storytelling.story "><td class="wrap">Can you play Landon Rides the Subway story</td><td class="wrap">Landon Rides the Subway</td><td class="wrap">Ans--&gt;You got it!
+Ans--&gt;Let's hear Landon Rides the Subway from Vooks
+Ans--&gt;That was great!
+Ans--&gt;Wanna listen to another one?</td><td>MIKO.STORYTELLING.STORY</td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="PASS" data-search="can you play goldilocks story goldilocks ans--&gt;sure!
+ans--&gt;let's hear goldilocks from vooks
+ans--&gt;that was fun!
+ans--&gt;wanna listen to another one? miko.storytelling.story "><td class="wrap">Can you play Goldilocks story</td><td class="wrap">Goldilocks</td><td class="wrap">Ans--&gt;Sure!
+Ans--&gt;Let's hear Goldilocks from Vooks
+Ans--&gt;That was fun!
+Ans--&gt;Wanna listen to another one?</td><td>MIKO.STORYTELLING.STORY</td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="PASS" data-search="can you play shopping with daddy story shopping with daddy ans--&gt;sure!
+ans--&gt;let's hear shopping with daddy from vooks
+ans--&gt;that was great!
+ans--&gt;wanna listen to another one? miko.storytelling.story "><td class="wrap">Can you play Shopping with Daddy story</td><td class="wrap">Shopping with Daddy</td><td class="wrap">Ans--&gt;Sure!
+Ans--&gt;Let's hear Shopping with Daddy from Vooks
+Ans--&gt;That was great!
+Ans--&gt;Wanna listen to another one?</td><td>MIKO.STORYTELLING.STORY</td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="PASS" data-search="can you play stay wild my child story stay wild my child ans--&gt;you got it!
+ans--&gt;let's hear stay wild my child from vooks
+ans--&gt;that was great!
+ans--&gt;wanna listen to another one? miko.storytelling.story "><td class="wrap">Can you play Stay Wild My Child story</td><td class="wrap">Stay Wild My Child</td><td class="wrap">Ans--&gt;You got it!
+Ans--&gt;Let's hear Stay Wild My Child from Vooks
+Ans--&gt;That was great!
+Ans--&gt;Wanna listen to another one?</td><td>MIKO.STORYTELLING.STORY</td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+</tbody></table><div class="empty">No test cases match the current filters.</div></div></details>
+<script>const search=document.getElementById('reportSearch');let activeFilter='ALL';function applyFilters(){const q=(search.value||'').toLowerCase();document.querySelectorAll('tr[data-status]').forEach(row=>{const statusMatch=activeFilter==='ALL'||row.dataset.status===activeFilter;const searchMatch=!q||row.dataset.search.includes(q);row.classList.toggle('hidden',!(statusMatch&&searchMatch));});document.querySelectorAll('details.section').forEach(section=>{const visible=[...section.querySelectorAll('tr[data-status]')].some(row=>!row.classList.contains('hidden'));section.querySelector('.empty').style.display=visible?'none':'block';});}search.addEventListener('input',applyFilters);document.querySelectorAll('.filter').forEach(button=>button.addEventListener('click',()=>{document.querySelectorAll('.filter').forEach(b=>b.classList.remove('active'));button.classList.add('active');activeFilter=button.dataset.filter;applyFilters();}));document.getElementById('exportCsv').addEventListener('click',()=>{const sections=[...document.querySelectorAll('details.section')];let csv='Sheet,Question,Expected Word,Actual Output,Intent,Result,Failure Reason\n';sections.forEach(section=>{const sheet=(section.querySelector('summary span')?.textContent||'').replace(/"/g,'""');section.querySelectorAll('tr[data-status]').forEach(row=>{if(row.classList.contains('hidden'))return;const cells=[...row.cells].map(cell=>{let text=(cell.innerText||'').trim();if(text.includes(',')||text.includes('"')||text.includes('\n'))text='"'+text.replace(/"/g,'""')+'"';return text;});csv+=['"'+sheet+'"',...cells].join(',')+'\n';});});const blob=new Blob([csv],{type:'text/csv;charset=utf-8'});const url=URL.createObjectURL(blob);const a=document.createElement('a');a.href=url;a.download='qa-validation-report.csv';a.click();URL.revokeObjectURL(url);});</script></main></body></html>

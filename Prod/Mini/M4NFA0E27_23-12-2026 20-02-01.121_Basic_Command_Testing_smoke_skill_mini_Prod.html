@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>QA Validation Report - M4NFA0E27</title>
+<style>:root{--ink:#172033;--muted:#667085;--line:#e5e7eb;--pass:#16833b;--pass-bg:#eaf7ee;--fail:#c73b3b;--fail-bg:#fdecec;--na:#667085;--na-bg:#f1f3f5;--blue:#315efb;}*{box-sizing:border-box}body{margin:0;font-family:Inter,Segoe UI,Arial,sans-serif;background:#f5f7fb;color:var(--ink)}.shell{max-width:1500px;margin:auto;padding:24px}.topbar{display:flex;justify-content:space-between;align-items:center;gap:16px;margin-bottom:18px}.topbar h1{font-size:24px;margin:0}.topbar p{margin:5px 0 0;color:var(--muted)}.actions{display:flex;gap:8px}.btn{border:1px solid var(--line);background:#fff;border-radius:8px;padding:9px 12px;color:var(--ink);cursor:pointer}.health{border-radius:16px;padding:20px;margin-bottom:16px;background:#fff;border:1px solid var(--line);display:flex;justify-content:space-between;align-items:center;gap:16px}.health.attention{border-left:5px solid var(--fail)}.health.healthy{border-left:5px solid var(--pass)}.health.neutral{border-left:5px solid var(--na)}.health-name{font-size:14px;color:var(--muted);font-weight:700;text-transform:uppercase}.health-status{font-size:22px;font-weight:800;margin-top:4px}.pass-rate{text-align:right}.pass-rate strong{font-size:28px}.progress{width:220px;height:8px;border-radius:99px;background:#edf0f4;overflow:hidden;margin-top:8px}.progress span{display:block;height:100%;background:var(--pass)}.cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-bottom:16px}.card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px}.card-label{color:var(--muted);font-size:13px}.card-value{font-size:28px;font-weight:800;margin-top:4px}.card.pass .card-value{color:var(--pass)}.card.fail .card-value{color:var(--fail)}.metadata{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 16px;margin-bottom:16px;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px}.meta-label{display:block;color:var(--muted);font-size:11px;text-transform:uppercase;font-weight:700}.meta-value{display:block;margin-top:4px;font-size:13px;word-break:break-word}.toolbar{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px;display:flex;gap:8px;align-items:center;margin-bottom:16px}.toolbar input{flex:1;min-width:180px;border:1px solid var(--line);border-radius:8px;padding:9px 11px}.filter{border:0;background:#f1f3f6;border-radius:8px;padding:9px 12px;cursor:pointer}.filter.active{background:var(--ink);color:#fff}.failure-panel{background:#fff;border:1px solid var(--line);border-radius:12px;padding:16px;margin-bottom:16px}.failure-panel h2{font-size:16px;margin:0 0 10px}.reason-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.reason{background:#fff8f8;border-left:3px solid var(--fail);padding:10px;border-radius:6px;font-size:13px}.reason strong{float:right}details.section{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:12px;overflow:hidden}details.section summary{list-style:none;cursor:pointer;padding:14px 16px;font-weight:800;display:flex;justify-content:space-between}details.section summary::-webkit-details-marker{display:none}.section-count{color:var(--muted);font-weight:600}.table-wrap{overflow-x:auto;padding:0 12px 12px}table{border-collapse:collapse;width:100%;min-width:900px}th,td{border-bottom:1px solid var(--line);padding:10px 8px;text-align:left;vertical-align:top;font-size:13px}th{background:#fafbfc;color:#475467;font-size:12px;text-transform:uppercase}td.wrap{white-space:pre-wrap;word-break:break-word}.badge{display:inline-block;border-radius:99px;padding:4px 9px;font-size:12px;font-weight:800}.badge.pass{background:var(--pass-bg);color:var(--pass)}.badge.fail{background:var(--fail-bg);color:var(--fail)}.badge.na{background:var(--na-bg);color:var(--na)}tr.hidden{display:none}.empty{display:none;text-align:center;padding:24px;color:var(--muted)}@media(max-width:900px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}.metadata{grid-template-columns:repeat(2,minmax(0,1fr))}.reason-grid{grid-template-columns:1fr}.topbar{align-items:flex-start}.health{align-items:flex-start}.progress{width:140px}}@media(max-width:560px){.shell{padding:12px}.topbar{flex-direction:column}.cards{grid-template-columns:1fr}.metadata{grid-template-columns:1fr}.toolbar{flex-wrap:wrap}.toolbar input{flex-basis:100%}.health{flex-direction:column}.pass-rate{text-align:left}.actions{width:100%}.actions .btn{flex:1}}@media print{body{background:#fff}.shell{padding:0}.actions,.toolbar{display:none}.cards,.metadata,.health,.failure-panel,details.section{break-inside:avoid}}</style></head><body><main class="shell">
+<header class="topbar"><div><h1>QA Validation Report</h1><p>Execution results and test-case details</p></div><div class="actions"><button class="btn" type="button" onclick="window.print()">Print / Save PDF</button><button class="btn" type="button" id="exportCsv">Export CSV</button></div></header>
+<section class="health healthy"><div><span class="health-name">Overall test health</span><div class="health-status">Healthy</div></div><div class="pass-rate"><strong>100%</strong><div>Execution pass rate</div><div class="progress"><span style="width:100%"></span></div></div></section>
+<section class="cards"><article class="card"><span class="card-label">Total executed</span><div class="card-value">24</div></article><article class="card pass"><span class="card-label">Passed</span><div class="card-value">24</div></article><article class="card fail"><span class="card-label">Failed</span><div class="card-value">0</div></article><article class="card"><span class="card-label">N/A / No result</span><div class="card-value">0</div></article></section>
+<section class="metadata"><div><span class="meta-label">Environment</span><span class="meta-value">prod</span></div><div><span class="meta-label">Bot</span><span class="meta-value">M4NFA0E27</span></div><div><span class="meta-label">Skill ID</span><span class="meta-value">30</span></div><div><span class="meta-label">Login</span><span class="meta-value">Yes (3)</span></div><div><span class="meta-label">Framework</span><span class="meta-value">Java / Maven</span></div><div><span class="meta-label">Generated</span><span class="meta-value">2026-12-23 20:02:01.168</span></div></section>
+<section class="toolbar"><input id="reportSearch" type="search" placeholder="Search questions, answers, intent, or failure reason" aria-label="Search report"><button class="filter active" type="button" data-filter="ALL">All</button><button class="filter" type="button" data-filter="PASS">Passed</button><button class="filter" type="button" data-filter="FAIL">Failed</button><button class="filter" type="button" data-filter="N/A">N/A</button></section>
+<details class="section" open><summary><span>Basic command - mini</span><span class="section-count">24 tests | 24 passed | 0 failed | 0 N/A</span></summary><div class="table-wrap"><table><thead><tr><th>Question</th><th>Expected Word</th><th>Actual Output</th><th>Intent</th><th>Result</th><th>Failure Reason</th></tr></thead><tbody>
+<tr data-status="PASS" data-search="can you make up a story? big, bear, mask, story ,amazing, awesome, sure, ready , moment ans--&gt;you got it!
+ans--&gt;manthan, let’s create an interesting story together, imagine what happens next, build your characters, and bring all your ideas to life in your own unique way!
+ans--&gt;time to put on my big bear mask to turn your idea into a story.
+ans--&gt;do you have an idea on how to begin the story? you can say yes or no.  "><td class="wrap">Can you make up a story?</td><td class="wrap">Big, Bear, Mask, story ,Amazing, Awesome, Sure, ready , moment</td><td class="wrap">Ans--&gt;You got it!
+Ans--&gt;Manthan, Let’s create an interesting story together, imagine what happens next, build your characters, and bring all your ideas to life in your own unique way!
+Ans--&gt;Time to put on my Big Bear Mask to turn your idea into a story.
+Ans--&gt;Do you have an idea on how to begin the story? You can say Yes or No.</td><td></td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="PASS" data-search="can you open storymaker big, bear, mask, story ,amazing, awesome, sure, ready , moment ans--&gt;you got it!
+ans--&gt;manthan, let’s create an interesting story together, imagine what happens next, build your characters, and bring all your ideas to life in your own unique way!
+ans--&gt;time to put on my big bear mask to turn your idea into a story.
+ans--&gt;do you have an idea on how to begin the story? you can say yes or no.  "><td class="wrap">Can you open storymaker</td><td class="wrap">Big, Bear, Mask, story ,Amazing, Awesome, Sure, ready , moment</td><td class="wrap">Ans--&gt;You got it!
+Ans--&gt;Manthan, Let’s create an interesting story together, imagine what happens next, build your characters, and bring all your ideas to life in your own unique way!
+Ans--&gt;Time to put on my Big Bear Mask to turn your idea into a story.
+Ans--&gt;Do you have an idea on how to begin the story? You can say Yes or No.</td><td></td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="PASS" data-search="lets create a wonderful story big, bear, mask, story ,amazing, awesome, sure, ready , moment ans--&gt;sure!
+ans--&gt;manthan, let’s create an interesting story together, imagine what happens next, build your characters, and bring all your ideas to life in your own unique way!
+ans--&gt;time to put on my big bear mask to turn your idea into a story.
+ans--&gt;do you have an idea on how to begin the story? you can say yes or no.  "><td class="wrap">Lets create a wonderful story</td><td class="wrap">Big, Bear, Mask, story ,Amazing, Awesome, Sure, ready , moment</td><td class="wrap">Ans--&gt;Sure!
+Ans--&gt;Manthan, Let’s create an interesting story together, imagine what happens next, build your characters, and bring all your ideas to life in your own unique way!
+Ans--&gt;Time to put on my Big Bear Mask to turn your idea into a story.
+Ans--&gt;Do you have an idea on how to begin the story? You can say Yes or No.</td><td></td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="PASS" data-search="lets make a story  big, bear, mask, story ,amazing, awesome, sure, ready , moment ans--&gt;you got it!
+ans--&gt;time to put on my big bear mask to turn your idea into a story.
+ans--&gt;do you have an idea on how to begin the story? you can say yes or no.  "><td class="wrap">Lets make a story </td><td class="wrap">Big, Bear, Mask, story ,Amazing, Awesome, Sure, ready , moment</td><td class="wrap">Ans--&gt;You got it!
+Ans--&gt;Time to put on my Big Bear Mask to turn your idea into a story.
+Ans--&gt;Do you have an idea on how to begin the story? You can say Yes or No.</td><td></td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="PASS" data-search="open dance master flat, spot, dance,amazing, awesome, sure, ready , moment ans--&gt;you got it!
+ans--&gt;looks like its dance o'clock!
+ans--&gt;you tap your toes and i'll roll my wheels to boomer dance song.  "><td class="wrap">Open dance master</td><td class="wrap">flat, spot, dance,Amazing, Awesome, Sure, ready , moment</td><td class="wrap">Ans--&gt;You got it!
+Ans--&gt;Looks like its dance o'clock!
+Ans--&gt;You tap your toes and I'll roll my wheels to Boomer Dance song.</td><td></td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="PASS" data-search="lets dance flat, spot, dance,amazing, awesome, sure, ready , moment ans--&gt;sure!
+ans--&gt;looks like its dance o'clock!
+ans--&gt;you tap your toes and i'll roll my wheels to boomer dance song.  "><td class="wrap">lets dance</td><td class="wrap">flat, spot, dance,Amazing, Awesome, Sure, ready , moment</td><td class="wrap">Ans--&gt;Sure!
+Ans--&gt;Looks like its dance o'clock!
+Ans--&gt;You tap your toes and I'll roll my wheels to Boomer Dance song.</td><td></td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="PASS" data-search="open storytime you, got, it,welcome, fantastic, stories,sure,amazing, awesome, ready , moment ans--&gt;you got it!
+ans--&gt;welcome to the fantastic world of stories,
+ans--&gt;it's story time!
+ans--&gt;aww-bloppity, i don't have lively lewis stories
+ans--&gt;would you like to hear dumbo the flying elephant ?  "><td class="wrap">Open storytime</td><td class="wrap">You, got, it,Welcome, fantastic, stories,Sure,Amazing, Awesome, ready , moment</td><td class="wrap">Ans--&gt;You got it!
+Ans--&gt;Welcome to the fantastic world of stories,
+Ans--&gt;It's story time!
+Ans--&gt;Aww-bloppity, I don't have lively lewis stories
+Ans--&gt;Would you like to hear Dumbo the flying elephant ?</td><td></td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="PASS" data-search="tell me a story got it ,story, time,sure,welcome,fantastic,amazing, awesome, ready , moment ans--&gt;you got it!
+ans--&gt;welcome to the fantastic world of stories,
+ans--&gt;it's story time!
+ans--&gt;let's hear alice in wonderland from disney
+ans--&gt;that was fun!
+ans--&gt;wanna listen to another one?  "><td class="wrap">Tell me a story</td><td class="wrap">got it ,story, time,Sure,Welcome,fantastic,Amazing, Awesome, ready , moment</td><td class="wrap">Ans--&gt;You got it!
+Ans--&gt;Welcome to the fantastic world of stories,
+Ans--&gt;It's story time!
+Ans--&gt;Let's hear Alice in Wonderland from Disney
+Ans--&gt;That was fun!
+Ans--&gt;Wanna listen to another one?</td><td></td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="PASS" data-search="open mind reader young, thinker, unleash, power, animal alive,mind reader ans--&gt;sure!
+ans--&gt;welcome to the mind reader show!
+ans--&gt;what should i try to read from your mind?
+ans--&gt;an animal or a number?  "><td class="wrap">Open mind reader</td><td class="wrap">young, thinker, unleash, power, animal alive,Mind Reader</td><td class="wrap">Ans--&gt;Sure!
+Ans--&gt;Welcome to the Mind Reader show!
+Ans--&gt;What should I try to read from your mind?
+Ans--&gt;an animal or a number?</td><td></td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="PASS" data-search="open role play lights on, imagination, upliketoday, amazing, awesome, sure, ready , moment ans--&gt;sure!
+ans--&gt;it’s time to pretend, make choices, and dive into amazing adventures together.
+ans--&gt;lights on, imagination up. let’s begin!
+ans--&gt;what would you like to be today?
+ans--&gt;do you want to be a superhero or a detective ?  "><td class="wrap">Open role play</td><td class="wrap">Lights on, imagination, upliketoday, Amazing, Awesome, Sure, ready , moment</td><td class="wrap">Ans--&gt;Sure!
+Ans--&gt;It’s time to pretend, make choices, and dive into amazing adventures together.
+Ans--&gt;Lights on, imagination up. Let’s begin!
+Ans--&gt;What would you like to be today?
+Ans--&gt;Do you want to be a superhero or a detective ?</td><td></td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="PASS" data-search="open santa time come, santa, ho ho,amazing, awesome, sure, ready , moment ans--&gt;sure!
+ans--&gt;come, let's meet santa!
+ans--&gt;ho ho ho! it's me, santa claus.
+ans--&gt;if you were santa for a day, what would you do? would you deliver presents to all the children, or take a magical ride in my sleigh to visit the north pole?  "><td class="wrap">Open santa time</td><td class="wrap">Come, Santa, ho ho,Amazing, Awesome, Sure, ready , moment</td><td class="wrap">Ans--&gt;Sure!
+Ans--&gt;Come, let's meet Santa!
+Ans--&gt;Ho ho ho! It's me, Santa Claus.
+Ans--&gt;If you were Santa for a day, what would you do? Would you deliver presents to all the children, or take a magical ride in my sleigh to visit the North Pole?</td><td></td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="PASS" data-search="open country explorer fasten ,seatbelt ,explorer,amazing, awesome, sure, ready , moment ans--&gt;you got it!
+ans--&gt;fasten your seatbelts! time to explore a new place!
+ans--&gt;what if you had a giant tomato in your hand—would you want to squish it, or eat it?  "><td class="wrap">Open country explorer</td><td class="wrap">Fasten ,seatbelt ,explorer,Amazing, Awesome, Sure, ready , moment</td><td class="wrap">Ans--&gt;You got it!
+Ans--&gt;Fasten your seatbelts! Time to explore a new place!
+Ans--&gt;What if you had a giant tomato in your hand—would you want to squish it, or eat it?</td><td></td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="PASS" data-search="open wildlife safari safari, hat,amazing, awesome, sure, ready , moment ans--&gt;you got it!
+ans--&gt;let me get my safari hat!
+ans--&gt;there are so many amazing animals out there! i am curious to know, which one is your favorite?  "><td class="wrap">Open wildlife safari</td><td class="wrap">Safari, hat,Amazing, Awesome, Sure, ready , moment</td><td class="wrap">Ans--&gt;You got it!
+Ans--&gt;Let me get my Safari hat!
+Ans--&gt;There are so many amazing animals out there! I am curious to know, which one is your favorite?</td><td></td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="PASS" data-search="open time traveller sure, going, back, time,amazing, awesome, sure, ready , moment ans--&gt;you got it!
+ans--&gt;we're going back in time!
+ans--&gt;what’s your favorite pair of shoes?  "><td class="wrap">Open time traveller</td><td class="wrap">Sure, going, back, time,Amazing, Awesome, Sure, ready , moment</td><td class="wrap">Ans--&gt;You got it!
+Ans--&gt;We're going back in time!
+Ans--&gt;What’s Your Favorite Pair of Shoes?</td><td></td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="PASS" data-search="open ocean explorer got it, grab, diving, suit,amazing, awesome, sure, ready , moment ans--&gt;sure!
+ans--&gt;let me grab my diving suit.
+ans--&gt;have you ever seen the ocean?  "><td class="wrap">Open ocean explorer</td><td class="wrap">got it, grab, diving, suit,Amazing, Awesome, Sure, ready , moment</td><td class="wrap">Ans--&gt;Sure!
+Ans--&gt;Let me grab my Diving suit.
+Ans--&gt;Have you ever seen the ocean?</td><td></td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="PASS" data-search="open space explorer got it ,space, suit, helmet,amazing, awesome, sure, ready , moment ans--&gt;you got it!
+ans--&gt;spacesuit on, helmet locked.
+ans--&gt;we''re flying past the sun! uff! why do you think we can’t look at it directly?  "><td class="wrap">Open space explorer</td><td class="wrap">got it ,Space, suit, helmet,Amazing, Awesome, Sure, ready , moment</td><td class="wrap">Ans--&gt;You got it!
+Ans--&gt;Spacesuit on, helmet locked.
+Ans--&gt;We''re flying past the Sun! Uff! Why do you think we can’t look at it directly?</td><td></td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="PASS" data-search="open guess the animal got it ,slipping, animal ,outfit,amazing, awesome, sure, ready , moment ans--&gt;sure!
+ans--&gt;hold on, i’m slipping into my animal expert outfit!
+ans--&gt;for each question,
+ans--&gt;choose an answer from the given options!
+ans--&gt;woobot! the farm animals are ready to play!
+ans--&gt;i’ll give you clues, and you guess which ones am i talking about.
+ans--&gt;can you score all 5 points? let’s find out!
+ans--&gt;question 1: which four-legged animal loves to play fetch?
+is it
+ans--&gt;dog, or chicken  "><td class="wrap">Open Guess the animal</td><td class="wrap">got it ,slipping, animal ,outfit,Amazing, Awesome, Sure, ready , moment</td><td class="wrap">Ans--&gt;Sure!
+Ans--&gt;Hold on, I’m slipping into my animal expert outfit!
+Ans--&gt;For each question,
+Ans--&gt;choose an answer from the given options!
+Ans--&gt;Woobot! The farm animals are ready to play!
+Ans--&gt;I’ll give you clues, and you guess which ones am I talking about.
+Ans--&gt;Can you score all 5 points? Let’s find out!
+Ans--&gt;Question 1: Which four-legged animal loves to play fetch?
+Is it
+Ans--&gt;Dog, or Chicken</td><td></td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="PASS" data-search="open math quiz got it, hold, grab, math, goggles,amazing, awesome, sure, ready , moment ans--&gt;you got it!
+ans--&gt;hold on! let me grab my math goggles!
+ans--&gt;for each question,
+ans--&gt;choose an answer from the given options!
+ans--&gt;hey, young math explorer!
+ans--&gt;get ready for five exciting math questions!
+ans--&gt;lets get started!
+ans--&gt;question 1: how many eyes does a person have? is it
+ans--&gt;2, or 3  "><td class="wrap">Open math quiz</td><td class="wrap">got it, hold, grab, math, goggles,Amazing, Awesome, Sure, ready , moment</td><td class="wrap">Ans--&gt;You got it!
+Ans--&gt;Hold on! Let me grab my math goggles!
+Ans--&gt;For each question,
+Ans--&gt;choose an answer from the given options!
+Ans--&gt;Hey, young Math explorer!
+Ans--&gt;Get ready for five exciting math questions!
+Ans--&gt;Lets get started!
+Ans--&gt;Question 1: How many eyes does a person have? Is it
+Ans--&gt;2, or 3</td><td></td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="PASS" data-search="open iheart radio okey ,dokey ,sure, iheart, radio,amazing, awesome, sure, ready , moment ans--&gt;okey dokey!
+ans--&gt;playing i knew it, i knew you from i knew it, i knew you by taylor swift on iheart radio miko.intent.iheart "><td class="wrap">Open iheart radio</td><td class="wrap">okey ,dokey ,Sure, iheart, radio,Amazing, Awesome, Sure, ready , moment</td><td class="wrap">Ans--&gt;Okey dokey!
+Ans--&gt;Playing I Knew It, I Knew You from I Knew It, I Knew You by Taylor Swift on iHeart Radio</td><td>MIKO.INTENT.IHEART</td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="PASS" data-search="open dance master sure, flat spot, dance,amazing, awesome, sure, ready , moment ans--&gt;you got it!
+ans--&gt;looks like its dance o'clock!
+ans--&gt;you tap your toes and i'll roll my wheels to punk dance song.  "><td class="wrap">Open dance master</td><td class="wrap">Sure, flat spot, dance,Amazing, Awesome, Sure, ready , moment</td><td class="wrap">Ans--&gt;You got it!
+Ans--&gt;Looks like its dance o'clock!
+Ans--&gt;You tap your toes and I'll roll my wheels to Punk dance song.</td><td></td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="PASS" data-search="open spot the odd one sure,hold on,let ,me ,put, my goggles,you got ,amazing, awesome, sure, ready , moment ans--&gt;you got it!
+ans--&gt;hold on! let me put on my goggles!
+ans--&gt;for each question,
+ans--&gt;spot the odd one out from the given options!
+ans--&gt;woobot! the animals are here.
+ans--&gt;get ready to spot the odd animal!
+ans--&gt;question 1: which one is different?
+ans--&gt;horse, cow, or spoon  "><td class="wrap">Open spot the odd one</td><td class="wrap">Sure,Hold on,Let ,me ,put, my goggles,You got ,Amazing, Awesome, Sure, ready , moment</td><td class="wrap">Ans--&gt;You got it!
+Ans--&gt;Hold on! Let me put on my goggles!
+Ans--&gt;For each question,
+Ans--&gt;spot the odd one out from the given options!
+Ans--&gt;Woobot! The animals are here.
+Ans--&gt;Get ready to spot the odd animal!
+Ans--&gt;Question 1: Which one is different?
+Ans--&gt;horse, cow, or spoon</td><td></td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="PASS" data-search="open spot the odd one quiz sure,hold on,let ,me ,put, my goggles,you got ,amazing, awesome, sure, ready , moment ans--&gt;you got it!
+ans--&gt;hold on! let me put on my goggles!
+ans--&gt;for each question,
+ans--&gt;spot the odd one out from the given options!
+ans--&gt;woobot! the animals are here.
+ans--&gt;get ready to spot the odd animal!
+ans--&gt;question 1: which one is different?
+ans--&gt;horse, cow, or spoon  "><td class="wrap">Open spot the odd one quiz</td><td class="wrap">Sure,Hold on,Let ,me ,put, my goggles,You got ,Amazing, Awesome, Sure, ready , moment</td><td class="wrap">Ans--&gt;You got it!
+Ans--&gt;Hold on! Let me put on my goggles!
+Ans--&gt;For each question,
+Ans--&gt;spot the odd one out from the given options!
+Ans--&gt;Woobot! The animals are here.
+Ans--&gt;Get ready to spot the odd animal!
+Ans--&gt;Question 1: Which one is different?
+Ans--&gt;horse, cow, or spoon</td><td></td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="PASS" data-search="open odd one out quiz sure,hold on,let ,me ,put, my goggles,you got ,amazing, awesome, sure, ready , moment ans--&gt;sure!
+ans--&gt;hold on! let me put on my goggles!
+ans--&gt;woobot! the animals are here.
+ans--&gt;get ready to spot the odd animal!
+ans--&gt;question 1: which one is different?
+ans--&gt;horse, cow, or spoon  "><td class="wrap">Open odd one out quiz</td><td class="wrap">Sure,Hold on,Let ,me ,put, my goggles,You got ,Amazing, Awesome, Sure, ready , moment</td><td class="wrap">Ans--&gt;Sure!
+Ans--&gt;Hold on! Let me put on my goggles!
+Ans--&gt;Woobot! The animals are here.
+Ans--&gt;Get ready to spot the odd animal!
+Ans--&gt;Question 1: Which one is different?
+Ans--&gt;horse, cow, or spoon</td><td></td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+<tr data-status="PASS" data-search="open odd man out quiz sure,hold on,let ,me ,put, my goggles,you got ,amazing, awesome, sure, ready , moment ans--&gt;sure!
+ans--&gt;hold on! let me put on my goggles!
+ans--&gt;woobot! the animals are here.
+ans--&gt;get ready to spot the odd animal!
+ans--&gt;question 1: which one is different?
+ans--&gt;horse, cow, or spoon  "><td class="wrap">Open odd man out quiz</td><td class="wrap">Sure,Hold on,Let ,me ,put, my goggles,You got ,Amazing, Awesome, Sure, ready , moment</td><td class="wrap">Ans--&gt;Sure!
+Ans--&gt;Hold on! Let me put on my goggles!
+Ans--&gt;Woobot! The animals are here.
+Ans--&gt;Get ready to spot the odd animal!
+Ans--&gt;Question 1: Which one is different?
+Ans--&gt;horse, cow, or spoon</td><td></td><td><span class="badge pass">PASS</span></td><td class="wrap"></td></tr>
+</tbody></table><div class="empty">No test cases match the current filters.</div></div></details>
+<script>const search=document.getElementById('reportSearch');let activeFilter='ALL';function applyFilters(){const q=(search.value||'').toLowerCase();document.querySelectorAll('tr[data-status]').forEach(row=>{const statusMatch=activeFilter==='ALL'||row.dataset.status===activeFilter;const searchMatch=!q||row.dataset.search.includes(q);row.classList.toggle('hidden',!(statusMatch&&searchMatch));});document.querySelectorAll('details.section').forEach(section=>{const visible=[...section.querySelectorAll('tr[data-status]')].some(row=>!row.classList.contains('hidden'));section.querySelector('.empty').style.display=visible?'none':'block';});}search.addEventListener('input',applyFilters);document.querySelectorAll('.filter').forEach(button=>button.addEventListener('click',()=>{document.querySelectorAll('.filter').forEach(b=>b.classList.remove('active'));button.classList.add('active');activeFilter=button.dataset.filter;applyFilters();}));document.getElementById('exportCsv').addEventListener('click',()=>{const sections=[...document.querySelectorAll('details.section')];let csv='Sheet,Question,Expected Word,Actual Output,Intent,Result,Failure Reason\n';sections.forEach(section=>{const sheet=(section.querySelector('summary span')?.textContent||'').replace(/"/g,'""');section.querySelectorAll('tr[data-status]').forEach(row=>{if(row.classList.contains('hidden'))return;const cells=[...row.cells].map(cell=>{let text=(cell.innerText||'').trim();if(text.includes(',')||text.includes('"')||text.includes('\n'))text='"'+text.replace(/"/g,'""')+'"';return text;});csv+=['"'+sheet+'"',...cells].join(',')+'\n';});});const blob=new Blob([csv],{type:'text/csv;charset=utf-8'});const url=URL.createObjectURL(blob);const a=document.createElement('a');a.href=url;a.download='qa-validation-report.csv';a.click();URL.revokeObjectURL(url);});</script></main></body></html>
