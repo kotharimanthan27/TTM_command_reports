@@ -41,6 +41,50 @@ def parse_metadata(base_name, folder=""):
     return category, badge_class, formatted_date
 
 
+def extract_report_stats(html_path):
+    """Parse pass/fail/total counts from an HTML report's summary section."""
+    try:
+        with open(html_path, "r", encoding="utf-8", errors="ignore") as f:
+            head = f.read(32768)
+    except OSError:
+        return None
+
+    # Modern report template (cards with card-label / card-value)
+    modern_match = re.search(
+        r'Total executed</span>\s*<div[^>]*>(\d+)</div>.*?'
+        r'Passed</span>\s*<div[^>]*>(\d+)</div>.*?'
+        r'Failed</span>\s*<div[^>]*>(\d+)</div>',
+        head,
+        re.S,
+    )
+    if modern_match:
+        total, passed, failed = (int(x) for x in modern_match.groups())
+        na_match = re.search(r'N/A[^<]*</span>\s*<div[^>]*>(\d+)</div>', head, re.S)
+        na = int(na_match.group(1)) if na_match else max(0, total - passed - failed)
+    else:
+        # Legacy report template (summary badges)
+        legacy_match = re.search(r'Passed:\s*(\d+).*?Failed:\s*(\d+)', head, re.S)
+        if not legacy_match:
+            return None
+        passed, failed = (int(x) for x in legacy_match.groups())
+        na_match = re.search(r'N/A:\s*(\d+)', head)
+        na = int(na_match.group(1)) if na_match else 0
+        total_match = re.search(r'Total:\s*(\d+)', head)
+        total = int(total_match.group(1)) if total_match else (passed + failed + na)
+
+    if total <= 0:
+        return None
+
+    pass_rate = round((passed / total) * 100)
+    return {
+        "passed": passed,
+        "failed": failed,
+        "na": na,
+        "total": total,
+        "pass_rate": pass_rate,
+    }
+
+
 def generate_index():
     groups = defaultdict(dict)
     all_files = []
@@ -88,13 +132,46 @@ def generate_index():
 
     categories = set()
     cards_html = ""
+    total_with_stats = 0
+    total_with_failures = 0
+    total_all_passing = 0
 
-    for item in sorted_groups:
+    for idx, item in enumerate(sorted_groups):
         base = item['base']
         folder = item.get('folder', '')
         category, badge_class, formatted_date = parse_metadata(base, folder)
         categories.add(category)
         search_query = f"{base} {folder} {category}".lower()
+        sort_date = get_sort_key(base)
+
+        stats = extract_report_stats(item['html']) if 'html' in item else None
+        if stats:
+            total_with_stats += 1
+            if stats['failed'] > 0:
+                total_with_failures += 1
+                status_attr = 'fail'
+            else:
+                total_all_passing += 1
+                status_attr = 'pass'
+
+            rate = stats['pass_rate']
+            rate_class = 'rate-good' if rate == 100 else ('rate-warn' if rate >= 80 else 'rate-bad')
+            stats_html = f"""          <div class="card-stats">
+            <div class="stats-row">
+              <span class="stat-pill stat-pass">{stats['passed']} Pass</span>
+              <span class="stat-pill {'stat-fail' if stats['failed'] > 0 else 'stat-zero'}">{stats['failed']} Fail</span>
+              <span class="stat-pill stat-total">{stats['total']} Total</span>
+              <span class="stat-rate {rate_class}">{rate}%</span>
+            </div>
+            <div class="stats-bar"><span class="stats-bar-fill {rate_class}" style="width:{rate}%"></span></div>
+          </div>"""
+            failed_attr = stats['failed']
+            rate_attr = rate
+        else:
+            status_attr = 'unknown'
+            stats_html = ""
+            failed_attr = -1
+            rate_attr = -1
 
         # HTML action
         if 'html' in item:
@@ -122,7 +199,7 @@ def generate_index():
             display_folder = folder.replace('/', ' &bull; ')
             folder_badge = f'<span class="badge badge-folder">{display_folder}</span>'
 
-        cards_html += f"""        <div class="report-card" data-category="{category}" data-search="{search_query}">
+        cards_html += f"""        <div class="report-card" data-category="{category}" data-search="{search_query}" data-status="{status_attr}" data-failed="{failed_attr}" data-rate="{rate_attr}" data-date="{sort_date}" data-order="{idx}">
           <div class="card-header">
             <div class="badges-wrapper">
               <span class="badge {badge_class}">{category}</span>
@@ -131,6 +208,7 @@ def generate_index():
             <span class="report-date">{formatted_date}</span>
           </div>
           <h3 class="report-name">{base}</h3>
+{stats_html}
           <div class="card-actions">
             {html_btn}
             {excel_btn}
@@ -198,9 +276,11 @@ def generate_index():
         font-size: 36px;
         font-weight: 800;
         letter-spacing: -0.025em;
+        color: #4f46e5;
         background: linear-gradient(135deg, #4f46e5 0%, #06b6d4 100%);
         -webkit-background-clip: text;
-        -webkit-fill-color: transparent;
+        background-clip: text;
+        -webkit-text-fill-color: transparent;
         margin-bottom: 8px;
       }}
 
@@ -272,6 +352,184 @@ def generate_index():
         border-color: var(--primary);
         color: #fff;
       }}
+
+      .header-summary {{
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 10px;
+        margin-top: 16px;
+      }}
+
+      .summary-chip {{
+        font-size: 13px;
+        font-weight: 600;
+        padding: 6px 14px;
+        border-radius: 999px;
+        background: var(--bg-card);
+        border: 1px solid var(--border-color);
+        color: var(--text-secondary);
+      }}
+
+      .summary-chip strong {{
+        color: var(--text-primary);
+      }}
+
+      .summary-chip.chip-fail strong {{
+        color: #dc2626;
+      }}
+
+      .summary-chip.chip-pass strong {{
+        color: #059669;
+      }}
+
+      .toolbar-row {{
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        align-items: center;
+        gap: 12px;
+        padding-top: 12px;
+        border-top: 1px solid var(--border-color);
+      }}
+
+      .status-filters {{
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+        align-items: center;
+      }}
+
+      .status-btn {{
+        padding: 6px 12px;
+        font-family: var(--font-family);
+        font-size: 13px;
+        font-weight: 600;
+        border-radius: 8px;
+        border: 1px solid var(--border-color);
+        background: #f8fafc;
+        color: var(--text-secondary);
+        cursor: pointer;
+        transition: all 0.2s ease;
+      }}
+
+      .status-btn:hover {{
+        border-color: #cbd5e1;
+        color: var(--text-primary);
+      }}
+
+      .status-btn.active {{
+        background: #0f172a;
+        border-color: #0f172a;
+        color: #fff;
+      }}
+
+      .status-btn.status-fail.active {{
+        background: #dc2626;
+        border-color: #dc2626;
+      }}
+
+      .status-btn.status-pass.active {{
+        background: #059669;
+        border-color: #059669;
+      }}
+
+      .toolbar-right {{
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        flex-wrap: wrap;
+      }}
+
+      .results-count {{
+        font-size: 13px;
+        font-weight: 600;
+        color: var(--text-secondary);
+      }}
+
+      .sort-select {{
+        padding: 6px 12px;
+        font-family: var(--font-family);
+        font-size: 13px;
+        font-weight: 600;
+        border-radius: 8px;
+        border: 1px solid var(--border-color);
+        background: #fff;
+        color: var(--text-primary);
+        cursor: pointer;
+        outline: none;
+      }}
+
+      .card-stats {{
+        margin-bottom: 16px;
+        padding: 10px 12px;
+        background: #f8fafc;
+        border: 1px solid var(--border-color);
+        border-radius: 10px;
+      }}
+
+      .stats-row {{
+        display: flex;
+        align-items: center;
+        gap: 6px;
+        flex-wrap: wrap;
+        margin-bottom: 8px;
+      }}
+
+      .stat-pill {{
+        font-size: 11px;
+        font-weight: 700;
+        padding: 2px 8px;
+        border-radius: 999px;
+      }}
+
+      .stat-pass {{
+        background: #dcfce7;
+        color: #166534;
+      }}
+
+      .stat-fail {{
+        background: #fee2e2;
+        color: #991b1b;
+      }}
+
+      .stat-zero {{
+        background: #f1f5f9;
+        color: #64748b;
+      }}
+
+      .stat-total {{
+        background: #e2e8f0;
+        color: #334155;
+      }}
+
+      .stat-rate {{
+        margin-left: auto;
+        font-size: 12px;
+        font-weight: 800;
+      }}
+
+      .stat-rate.rate-good {{ color: #059669; }}
+      .stat-rate.rate-warn {{ color: #d97706; }}
+      .stat-rate.rate-bad {{ color: #dc2626; }}
+
+      .stats-bar {{
+        width: 100%;
+        height: 6px;
+        background: #e2e8f0;
+        border-radius: 999px;
+        overflow: hidden;
+      }}
+
+      .stats-bar-fill {{
+        display: block;
+        height: 100%;
+        border-radius: 999px;
+      }}
+
+      .stats-bar-fill.rate-good {{ background: #10b981; }}
+      .stats-bar-fill.rate-warn {{ background: #f59e0b; }}
+      .stats-bar-fill.rate-bad {{ background: #ef4444; }}
 
       /* Reports Grid */
       .reports-grid {{
@@ -451,6 +709,11 @@ def generate_index():
       <header>
         <h1 class="header-title">TTM Command Reports</h1>
         <p class="header-subtitle">Access your latest automation test runs, Excel workbooks, and execution logs</p>
+        <div class="header-summary">
+          <span class="summary-chip"><strong>{len(sorted_groups)}</strong> Total Reports</span>
+          <span class="summary-chip chip-pass"><strong>{total_all_passing}</strong> All Passing</span>
+          <span class="summary-chip chip-fail"><strong>{total_with_failures}</strong> With Failures</span>
+        </div>
       </header>
 
       <section class="controls">
@@ -459,6 +722,22 @@ def generate_index():
         </div>
         <div class="filters-wrapper">
           {filter_buttons_html}        </div>
+        <div class="toolbar-row">
+          <div class="status-filters">
+            <button class="status-btn active" data-status="all">All Results</button>
+            <button class="status-btn status-fail" data-status="fail">Has Failures ({total_with_failures})</button>
+            <button class="status-btn status-pass" data-status="pass">100% Passed ({total_all_passing})</button>
+          </div>
+          <div class="toolbar-right">
+            <span class="results-count" id="results-count">Showing {len(sorted_groups)} of {len(sorted_groups)}</span>
+            <select id="sort-select" class="sort-select" aria-label="Sort reports">
+              <option value="newest">Newest First</option>
+              <option value="oldest">Oldest First</option>
+              <option value="most-failed">Most Failures</option>
+              <option value="lowest-rate">Lowest Pass Rate</option>
+            </select>
+          </div>
+        </div>
       </section>
 
       <section class="reports-grid" id="reports-grid">
@@ -472,23 +751,65 @@ def generate_index():
     <script>
       const searchInput = document.getElementById('search-input');
       const filterButtons = document.querySelectorAll('.filter-btn');
-      const reportCards = document.querySelectorAll('.report-card');
+      const statusButtons = document.querySelectorAll('.status-btn');
+      const sortSelect = document.getElementById('sort-select');
+      const reportsGrid = document.getElementById('reports-grid');
+      const reportCards = Array.from(document.querySelectorAll('.report-card'));
       const emptyState = document.getElementById('empty-state');
+      const resultsCount = document.getElementById('results-count');
+      const totalCards = reportCards.length;
 
       let activeFilter = 'all';
+      let activeStatus = 'all';
       let searchQuery = '';
+      let activeSort = 'newest';
+
+      function syncUrlParams() {{
+        const params = new URLSearchParams();
+        if (searchQuery) params.set('q', searchQuery);
+        if (activeFilter !== 'all') params.set('category', activeFilter);
+        if (activeStatus !== 'all') params.set('status', activeStatus);
+        if (activeSort !== 'newest') params.set('sort', activeSort);
+        const query = params.toString();
+        const nextUrl = query ? `${{window.location.pathname}}?${{query}}` : window.location.pathname;
+        window.history.replaceState(null, '', nextUrl);
+      }}
+
+      function sortCards() {{
+        const sorted = [...reportCards].sort((a, b) => {{
+          if (activeSort === 'oldest') {{
+            return Number(b.getAttribute('data-order')) - Number(a.getAttribute('data-order'));
+          }}
+          if (activeSort === 'most-failed') {{
+            const diff = Number(b.getAttribute('data-failed')) - Number(a.getAttribute('data-failed'));
+            return diff !== 0 ? diff : Number(a.getAttribute('data-order')) - Number(b.getAttribute('data-order'));
+          }}
+          if (activeSort === 'lowest-rate') {{
+            const rateA = Number(a.getAttribute('data-rate'));
+            const rateB = Number(b.getAttribute('data-rate'));
+            const normA = rateA < 0 ? 999 : rateA;
+            const normB = rateB < 0 ? 999 : rateB;
+            const diff = normA - normB;
+            return diff !== 0 ? diff : Number(a.getAttribute('data-order')) - Number(b.getAttribute('data-order'));
+          }}
+          return Number(a.getAttribute('data-order')) - Number(b.getAttribute('data-order'));
+        }});
+        sorted.forEach(card => reportsGrid.insertBefore(card, emptyState));
+      }}
 
       function filterReports() {{
         let visibleCount = 0;
 
         reportCards.forEach(card => {{
           const cardCategory = card.getAttribute('data-category');
+          const cardStatus = card.getAttribute('data-status');
           const cardSearch = card.getAttribute('data-search') || '';
 
           const matchesFilter = (activeFilter === 'all' || cardCategory === activeFilter);
+          const matchesStatus = (activeStatus === 'all' || cardStatus === activeStatus);
           const matchesSearch = cardSearch.includes(searchQuery);
 
-          if (matchesFilter && matchesSearch) {{
+          if (matchesFilter && matchesStatus && matchesSearch) {{
             card.style.display = 'flex';
             visibleCount++;
           }} else {{
@@ -496,12 +817,46 @@ def generate_index():
           }}
         }});
 
-        if (visibleCount === 0) {{
-          emptyState.style.display = 'block';
-        }} else {{
-          emptyState.style.display = 'none';
-        }}
+        resultsCount.textContent = `Showing ${{visibleCount}} of ${{totalCards}}`;
+        emptyState.style.display = visibleCount === 0 ? 'block' : 'none';
+        syncUrlParams();
       }}
+
+      // Restore filters from URL if present
+      (function initFromUrl() {{
+        const params = new URLSearchParams(window.location.search);
+        const q = params.get('q');
+        const cat = params.get('category');
+        const st = params.get('status');
+        const sort = params.get('sort');
+
+        if (q) {{
+          searchQuery = q.toLowerCase().trim();
+          searchInput.value = q;
+        }}
+        if (cat) {{
+          const matchBtn = Array.from(filterButtons).find(b => b.getAttribute('data-filter') === cat);
+          if (matchBtn) {{
+            filterButtons.forEach(b => b.classList.remove('active'));
+            matchBtn.classList.add('active');
+            activeFilter = cat;
+          }}
+        }}
+        if (st) {{
+          const matchSt = Array.from(statusButtons).find(b => b.getAttribute('data-status') === st);
+          if (matchSt) {{
+            statusButtons.forEach(b => b.classList.remove('active'));
+            matchSt.classList.add('active');
+            activeStatus = st;
+          }}
+        }}
+        if (sort && ['newest', 'oldest', 'most-failed', 'lowest-rate'].includes(sort)) {{
+          activeSort = sort;
+          sortSelect.value = sort;
+          sortCards();
+        }}
+        filterReports();
+      }})();
 
       searchInput.addEventListener('input', (e) => {{
         searchQuery = e.target.value.toLowerCase().trim();
@@ -515,6 +870,21 @@ def generate_index():
           activeFilter = btn.getAttribute('data-filter');
           filterReports();
         }});
+      }});
+
+      statusButtons.forEach(btn => {{
+        btn.addEventListener('click', () => {{
+          statusButtons.forEach(b => b.classList.remove('active'));
+          btn.classList.add('active');
+          activeStatus = btn.getAttribute('data-status');
+          filterReports();
+        }});
+      }});
+
+      sortSelect.addEventListener('change', (e) => {{
+        activeSort = e.target.value;
+        sortCards();
+        filterReports();
       }});
     </script>
   </body>
